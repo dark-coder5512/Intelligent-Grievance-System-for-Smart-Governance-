@@ -1,0 +1,1401 @@
+Complaint_ID,Complaint_Text,Category,Location,Priority_Level,Response_Status
+G0001,Foul odour from drains in evenings,Drainage & Sewage,"Ward 9, Sector 15, Vadodara",Medium,Pending
+G0002,Request for organizing health awareness camp,Healthcare,"Ward 15, Mira Road, Rajkot",Low,Resolved
+G0003,Voltage fluctuations damaging appliances in evening,Electricity,"Ward 38, Behala, Mumbai",Medium,Resolved
+G0004,Burning of leaves causing smoke in neighborhood,Pollution,"Ward 7, Civil Lines, Amritsar",Medium,Escalated
+G0005,Chain snatching incidents reported twice this week near railway crossing,Public Safety,"Ward 35, Sector 21, Amritsar",High,Escalated
+G0006,Illegal dumping of industrial waste near police chowki affecting residents,Pollution,"Ward 46, Old City, Bengaluru",High,Pending
+G0007,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 25, Behala, Faridabad",High,Resolved
+G0008,Install drinking water tap in park,Parks & Recreation,"Ward 45, Hadapsar, Chennai",Low,Resolved
+G0009,Lab reports delayed beyond expected time,Healthcare,"Ward 25, Behala, Thane",Medium,Pending
+G0010,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 21, Tollygunge, Nagpur",Medium,Pending
+G0011,Frequent bus cancellations on Route 7B affecting office commuters,Transport,"Ward 26, Old Town, Faridabad",High,Escalated
+G0012,Request for additional street light in dark stretch,Electricity,"Ward 38, Tollygunge, Madurai",Low,Resolved
+G0013,Request for CCTV installation at market junction,Public Safety,"Ward 10, Vijay Nagar, Lucknow",Low,Pending
+G0014,Live wire hanging after storm; immediate action required,Electricity,"Ward 34, Banjara Hills, Thane",High,Escalated
+G0015,Manhole cover missing; open drain dangerous for pedestrians,Drainage & Sewage,"Ward 8, Chromepet, Noida",High,Escalated
+G0016,No water supply for 13 days in our area; residents facing severe hardship,Water Supply,"Ward 33, Sector 15, Bhubaneswar",High,Escalated
+G0017,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 35, Perungudi, Mumbai",High,Escalated
+G0018,Loud late-night gatherings causing disturbance,Public Safety,"Ward 16, Model Town, Visakhapatnam",Medium,Pending
+G0019,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 9, Kharadi, Ghaziabad",Medium,Pending
+G0020,Shortage of essential medicines for chronic patients,Healthcare,"Ward 46, Andheri East, Chandigarh",High,Pending
+G0021,Garbage collection is delayed by 10 days in our area,Sanitation,"Ward 15, Old City, Guwahati",Medium,Resolved
+G0022,Large potholes on main road near metro station causing accidents,Roads,"Ward 46, Vijay Nagar, Hyderabad",High,Resolved
+G0023,Large potholes on main road near primary school causing accidents,Roads,"Ward 16, Behala, Varanasi",High,Escalated
+G0024,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 27, Salt Lake, Pune",Medium,Escalated
+G0025,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 44, Old Town, Pune",Medium,Resolved
+G0026,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 13, Attapur, Gurugram",Medium,Resolved
+G0027,Large potholes on main road near hospital gate causing accidents,Roads,"Ward 29, Sahakara Nagar, Pune",High,Pending
+G0028,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 27, Madipakkam, Ghaziabad",Medium,Pending
+G0029,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 17, Patliputra, Thiruvananthapuram",Medium,Pending
+G0030,Ambulance response delayed by over 49 minutes for critical case,Healthcare,"Ward 19, Hinjawadi, Hyderabad",High,Escalated
+G0031,Foul odour from drains in evenings,Drainage & Sewage,"Ward 38, Rajarhat, Prayagraj",Medium,Pending
+G0032,Open borewell spotted near playground posing life threat,Public Safety,"Ward 39, Old City, Visakhapatnam",High,Escalated
+G0033,Transformer sparking near primary school; risk of fire,Electricity,"Ward 27, Kharadi, Jamshedpur",High,Pending
+G0034,Reflective road studs required on service road,Roads,"Ward 16, Banjara Hills, Chandigarh",Low,Resolved
+G0035,Request for more benches and dustbins,Parks & Recreation,"Ward 40, Gorakhpur Colony, Pune",Low,Pending
+G0036,Request for additional street light in dark stretch,Electricity,"Ward 5, Gachibowli, Madurai",Low,Resolved
+G0037,Severe ceiling leak in classroom during rains,Education,"Ward 43, Sahakara Nagar, Bhubaneswar",High,Escalated
+G0038,"Dead animal carcass not removed near primary school, posing serious hygiene issues",Sanitation,"Ward 18, Chromepet, Rajkot",High,Escalated
+G0039,Stormwater drain clogged with silt near railway crossing,Drainage & Sewage,"Ward 17, Model Town, Kolkata",Medium,Resolved
+G0040,Garbage collection is delayed by 6 days in our area,Sanitation,"Ward 50, Sector 62, Patna",Medium,Pending
+G0041,No water supply for 13 days in our area; residents facing severe hardship,Water Supply,"Ward 8, Old City, Surat",High,Pending
+G0042,Garbage collection is delayed by 7 days in our area,Sanitation,"Ward 3, Andheri East, Madurai",Medium,Pending
+G0043,Frequent bus cancellations on Route 5C affecting office commuters,Transport,"Ward 23, Sahakara Nagar, Dehradun",High,Escalated
+G0044,Sports equipment request pending,Education,"Ward 2, Anna Nagar, Guwahati",Low,Resolved
+G0045,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 31, Whitefield, Indore",High,Escalated
+G0046,Slow water outflow; drain needs desilting,Drainage & Sewage,"Ward 43, Salt Lake, Chandigarh",Medium,Resolved
+G0047,Accident-prone junction without signals near temple road,Transport,"Ward 26, Hadapsar, Vadodara",High,Escalated
+G0048,Broken desks and benches need repair,Education,"Ward 3, Sector 15, Rajkot",Medium,Pending
+G0049,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 8, Malleswaram, Nashik",Medium,Resolved
+G0050,Garbage hasn’t been collected for 13 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 24, Vyttila, Chennai",High,Escalated
+G0051,Reflective road studs required on service road,Roads,"Ward 33, Andheri East, Dehradun",Low,Resolved
+G0052,Broken speed breaker near hospital gate causing inconvenience,Roads,"Ward 43, Malleswaram, Bhopal",Medium,Resolved
+G0053,Street light timer needs adjustment,Electricity,"Ward 14, Vyttila, Jamshedpur",Low,Pending
+G0054,Update timings on bus stop display board,Transport,"Ward 33, Rajarhat, Lucknow",Low,Resolved
+G0055,Water supply limited to 3 hours a day; request extension,Water Supply,"Ward 44, Andheri East, Kochi",Medium,Pending
+G0056,Request for organizing health awareness camp,Healthcare,"Ward 30, Kankarbagh, Nashik",Low,Resolved
+G0057,Primary health center closed during emergency hours,Healthcare,"Ward 49, Sector 15, Noida",High,Escalated
+G0058,Chain snatching incidents reported twice this week near market junction,Public Safety,"Ward 8, Patliputra, Jaipur",High,Escalated
+G0059,Water pipeline burst flooding houses near police chowki,Water Supply,"Ward 28, Sahakara Nagar, Gurugram",High,Resolved
+G0060,Manhole cover missing; open drain dangerous for pedestrians,Drainage & Sewage,"Ward 50, Perungudi, Varanasi",High,Escalated
+G0061,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 16, Behala, Guwahati",Medium,Pending
+G0062,Boundary fence collapsed; stray animals entering park,Parks & Recreation,"Ward 45, DLF Phase 3, Coimbatore",High,Pending
+G0063,Request for additional street light in dark stretch,Electricity,"Ward 14, Kankarbagh, Amritsar",Low,Resolved
+G0064,Water supply limited to 4 hours a day; request extension,Water Supply,"Ward 23, Andheri East, Amritsar",Medium,Pending
+G0065,Severe ceiling leak in classroom during rains,Education,"Ward 18, Vyttila, Varanasi",High,Escalated
+G0066,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 30, Sector 62, Gwalior",Medium,Resolved
+G0067,Sewage being released into lake; fish dying,Pollution,"Ward 9, Patliputra, Bhopal",High,Escalated
+G0068,Request to install new speed breaker near school,Roads,"Ward 22, Malleswaram, Nagpur",Low,Resolved
+G0069,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 23, Whitefield, Chennai",High,Resolved
+G0070,Reflective road studs required on service road,Roads,"Ward 40, DLF Phase 3, Visakhapatnam",Low,Resolved
+G0071,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 50, Kukatpally, Lucknow",Medium,Resolved
+G0072,Mid-day meal quality causing food poisoning in students,Education,"Ward 7, Kalyanpur, Delhi",High,Pending
+G0073,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 5, Kalyanpur, Visakhapatnam",High,Escalated
+G0074,Request to install new speed breaker near school,Roads,"Ward 23, Attapur, Noida",Low,Pending
+G0075,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 32, Sector 15, Noida",Medium,Resolved
+G0076,Vaccination camp schedule not communicated properly,Healthcare,"Ward 40, Attapur, Ghaziabad",Medium,Resolved
+G0077,Broken speed breaker near hospital gate causing inconvenience,Roads,"Ward 6, Behala, Gurugram",Medium,Escalated
+G0078,Frequent power cuts 5 times a day; patient on medical equipment affected,Electricity,"Ward 32, Kandivali West, Bhopal",High,Escalated
+G0079,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 39, Satellite, Nagpur",Medium,Pending
+G0080,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 32, Sahakara Nagar, Visakhapatnam",High,Pending
+G0081,Occasional litter near market area requires attention,Sanitation,"Ward 6, Chromepet, Kochi",Low,Resolved
+G0082,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 28, Sahakara Nagar, Guwahati",Medium,Pending
+G0083,Water pipeline burst flooding houses near playground,Water Supply,"Ward 47, Salt Lake, Ranchi",High,Escalated
+G0084,Manhole cover missing; open drain dangerous for pedestrians,Drainage & Sewage,"Ward 48, Rajarhat, Nagpur",High,Escalated
+G0085,Shortage of essential medicines for chronic patients,Healthcare,"Ward 19, Whitefield, Madurai",High,Escalated
+G0086,Boundary wall broken at government school posing safety risk,Education,"Ward 4, Sahakara Nagar, Thiruvananthapuram",High,Resolved
+G0087,Foul odour from drains in evenings,Drainage & Sewage,"Ward 37, Chromepet, Ghaziabad",Medium,Pending
+G0088,Street sweeping is irregular; litter piling up near playground,Sanitation,"Ward 8, Old City, Chandigarh",Medium,Pending
+G0089,Need benches in waiting area for elderly,Healthcare,"Ward 37, Andheri East, Kolkata",Low,Resolved
+G0090,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 50, Perungudi, Amritsar",Medium,Resolved
+G0091,Transformer sparking near playground; risk of fire,Electricity,"Ward 40, Sector 15, Coimbatore",High,Pending
+G0092,Garbage collection is delayed by 12 days in our area,Sanitation,"Ward 12, Sahakara Nagar, Chennai",Medium,Pending
+G0093,Stormwater drain clogged with silt near community hall,Drainage & Sewage,"Ward 15, Chromepet, Thiruvananthapuram",Medium,Pending
+G0094,School bus often late; causes inconvenience,Education,"Ward 28, Sector 21, Vadodara",Medium,Pending
+G0095,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 11, Andheri East, Rajkot",Medium,Resolved
+G0096,Last-mile connectivity issues from metro station,Transport,"Ward 45, Tollygunge, Nagpur",Medium,Resolved
+G0097,Water supply limited to 1 hours a day; request extension,Water Supply,"Ward 28, Kandivali West, Rajkot",Medium,Resolved
+G0098,Street lights not working on main road for 5 days,Electricity,"Ward 37, Rajendra Nagar, Bhopal",Medium,Pending
+G0099,Boundary fence collapsed; stray animals entering park,Parks & Recreation,"Ward 41, Madipakkam, Kolkata",High,Escalated
+G0100,Thick smoke from factory causing breathing issues,Pollution,"Ward 11, Miyapur, Dehradun",High,Escalated
+G0101,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 30, Civil Lines, Ranchi",High,Escalated
+G0102,Walking track damaged at multiple points,Parks & Recreation,"Ward 43, Attapur, Faridabad",Medium,Resolved
+G0103,Accident-prone junction without signals near community hall,Transport,"Ward 41, Panampilly Nagar, Hyderabad",High,Pending
+G0104,Shortage of teachers for math and science,Education,"Ward 8, Shastri Nagar, Rajkot",Medium,Resolved
+G0105,Request for new water connection in recently built lane,Water Supply,"Ward 6, Whitefield, Ahmedabad",Low,Resolved
+G0106,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 33, Newtown, Nagpur",High,Resolved
+G0107,Construction dust not controlled; request water sprinkling,Pollution,"Ward 25, Salt Lake, Rajkot",Medium,Pending
+G0108,Foul odour from drains in evenings,Drainage & Sewage,"Ward 33, Behala, Mumbai",Medium,Escalated
+G0109,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 35, Rajarhat, Mysuru",High,Pending
+G0110,Boundary fence collapsed; stray animals entering park,Parks & Recreation,"Ward 13, Satellite, Visakhapatnam",High,Escalated
+G0111,Mid-day meal quality causing food poisoning in students,Education,"Ward 48, Rajarhat, Amritsar",High,Escalated
+G0112,Boundary fence collapsed; stray animals entering park,Parks & Recreation,"Ward 7, Panampilly Nagar, Pune",High,Resolved
+G0113,Place more signage against littering in market,Pollution,"Ward 5, Rajarhat, Patna",Low,Resolved
+G0114,Need planting of shade trees around periphery,Parks & Recreation,"Ward 21, Vijay Nagar, Varanasi",Low,Pending
+G0115,Water supply limited to 2 hours a day; request extension,Water Supply,"Ward 15, Civil Lines, Noida",Medium,Resolved
+G0116,Request for additional dustbin near primary school,Sanitation,"Ward 21, Model Town, Thiruvananthapuram",Low,Resolved
+G0117,Schedule for tanker supply not communicated properly,Water Supply,"Ward 37, Hadapsar, Bhopal",Low,Resolved
+G0118,Garbage hasn’t been collected for 11 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 32, Kalyanpur, Surat",High,Pending
+G0119,Request for additional street light in dark stretch,Electricity,"Ward 30, Chromepet, Vadodara",Low,Pending
+G0120,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 45, Banjara Hills, Faridabad",Medium,Pending
+G0121,Need more signage for no-parking zone,Public Safety,"Ward 25, Gorakhpur Colony, Mysuru",Low,Pending
+G0122,Meter reading not updated for last cycle,Water Supply,"Ward 18, Indira Nagar, Nashik",Low,Resolved
+G0123,Large tree branch about to fall near walkway,Parks & Recreation,"Ward 39, Baner, Kochi",High,Pending
+G0124,Contaminated water with foul smell causing stomach issues,Water Supply,"Ward 41, Old Town, Bengaluru",High,Escalated
+G0125,Boundary fence collapsed; stray animals entering park,Parks & Recreation,"Ward 6, Chromepet, Ranchi",High,Escalated
+G0126,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 34, Mira Road, Nagpur",Medium,Pending
+G0127,Request to conduct air quality monitoring in our ward,Pollution,"Ward 8, Patliputra, Chennai",Low,Pending
+G0128,Request to conduct air quality monitoring in our ward,Pollution,"Ward 6, Tollygunge, Mumbai",Low,Resolved
+G0129,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 38, Malleswaram, Madurai",High,Escalated
+G0130,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 42, Old City, Faridabad",Medium,Resolved
+G0131,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 3, Andheri East, Varanasi",Medium,Escalated
+G0132,Manhole cover missing; open drain dangerous for pedestrians,Drainage & Sewage,"Ward 24, Kharadi, Vadodara",High,Escalated
+G0133,Transformer sparking near metro station; risk of fire,Electricity,"Ward 32, Shyamnagar, Dehradun",High,Pending
+G0134,Water pipeline burst flooding houses near community hall,Water Supply,"Ward 16, Kukatpally, Pune",High,Escalated
+G0135,Street light timer needs adjustment,Electricity,"Ward 18, Salt Lake, Ahmedabad",Low,Resolved
+G0136,Water pipeline burst flooding houses near primary school,Water Supply,"Ward 16, Sector 62, Nashik",High,Escalated
+G0137,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 15, Miyapur, Surat",Medium,Pending
+G0138,Generators running without silencers near homes,Pollution,"Ward 12, Sector 21, Delhi",Medium,Pending
+G0139,Voltage fluctuations damaging appliances in evening,Electricity,"Ward 2, Anna Nagar, Patna",Medium,Resolved
+G0140,Request to install new speed breaker near school,Roads,"Ward 31, Panampilly Nagar, Madurai",Low,Pending
+G0141,Update timings on bus stop display board,Transport,"Ward 47, Kharadi, Kanpur",Low,Resolved
+G0142,Transformer sparking near playground; risk of fire,Electricity,"Ward 28, Hadapsar, Pune",High,Pending
+G0143,Construction dust not controlled; request water sprinkling,Pollution,"Ward 5, Sector 62, Nagpur",Medium,Pending
+G0144,Shortage of essential medicines for chronic patients,Healthcare,"Ward 30, Mira Road, Rajkot",High,Escalated
+G0145,Thick smoke from factory causing breathing issues,Pollution,"Ward 28, Panampilly Nagar, Kochi",High,Escalated
+G0146,Thick smoke from factory causing breathing issues,Pollution,"Ward 21, Vyttila, Ranchi",High,Pending
+G0147,Lab reports delayed beyond expected time,Healthcare,"Ward 6, Civil Lines, Noida",Medium,Pending
+G0148,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 43, Sector 21, Dehradun",Medium,Pending
+G0149,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 23, Sector 15, Nashik",High,Escalated
+G0150,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 23, Sahakara Nagar, Madurai",High,Escalated
+G0151,Request for additional dustbin near temple road,Sanitation,"Ward 39, Kharadi, Nagpur",Low,Escalated
+G0152,Broken play equipment injuring children in park,Parks & Recreation,"Ward 1, Anna Nagar, Surat",High,Resolved
+G0153,Sewage being released into lake; fish dying,Pollution,"Ward 25, Kankarbagh, Faridabad",High,Escalated
+G0154,Street lights not working on main road for 6 days,Electricity,"Ward 4, DLF Phase 3, Lucknow",Medium,Resolved
+G0155,Sports equipment request pending,Education,"Ward 32, Aliganj, Gurugram",Low,Resolved
+G0156,Accident-prone junction without signals near temple road,Transport,"Ward 8, Chromepet, Jamshedpur",High,Escalated
+G0157,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 39, Model Town, Mumbai",Medium,Pending
+G0158,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 21, Sector 21, Mumbai",Medium,Resolved
+G0159,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 33, Sahakara Nagar, Mysuru",High,Pending
+G0160,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 30, Old City, Ranchi",Medium,Pending
+G0161,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 26, Shastri Nagar, Ranchi",Medium,Escalated
+G0162,Park lights not working; area dark in evenings,Parks & Recreation,"Ward 7, Gachibowli, Noida",Medium,Resolved
+G0163,School bus often late; causes inconvenience,Education,"Ward 15, Miyapur, Lucknow",Medium,Resolved
+G0164,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 47, Old Town, Surat",Medium,Pending
+G0165,Frequent power cuts 4 times a day; patient on medical equipment affected,Electricity,"Ward 49, Old Town, Chennai",High,Escalated
+G0166,Request for periodic drain cleaning schedule,Drainage & Sewage,"Ward 41, Kandivali West, Surat",Low,Resolved
+G0167,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 23, Mira Road, Chennai",High,Escalated
+G0168,Severe ceiling leak in classroom during rains,Education,"Ward 5, Old Town, Kolkata",High,Escalated
+G0169,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 29, Gorakhpur Colony, Indore",High,Escalated
+G0170,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 7, Miyapur, Kolkata",Medium,Resolved
+G0171,Last-mile connectivity issues from metro station,Transport,"Ward 24, Kukatpally, Thiruvananthapuram",Medium,Pending
+G0172,Severe ceiling leak in classroom during rains,Education,"Ward 5, Miyapur, Pune",High,Pending
+G0173,Water supply limited to 2 hours a day; request extension,Water Supply,"Ward 38, Kharadi, Surat",Medium,Resolved
+G0174,Accident-prone junction without signals near temple road,Transport,"Ward 20, Sahakara Nagar, Amritsar",High,Pending
+G0175,Last-mile connectivity issues from metro station,Transport,"Ward 33, Kukatpally, Delhi",Medium,Resolved
+G0176,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 15, Sector 62, Surat",High,Pending
+G0177,Shortage of teachers for math and science,Education,"Ward 43, Miyapur, Gwalior",Medium,Resolved
+G0178,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 47, Panampilly Nagar, Bengaluru",Medium,Resolved
+G0179,Street name boards missing at two junctions,Roads,"Ward 49, Panampilly Nagar, Kochi",Low,Pending
+G0180,Large tree branch about to fall near walkway,Parks & Recreation,"Ward 44, Gorakhpur Colony, Gurugram",High,Escalated
+G0181,Accident-prone junction without signals near temple road,Transport,"Ward 39, Sector 62, Patna",High,Escalated
+G0182,Frequent power cuts 8 times a day; patient on medical equipment affected,Electricity,"Ward 19, Civil Lines, Lucknow",High,Pending
+G0183,Street name boards missing at two junctions,Roads,"Ward 29, Baner, Delhi",Low,Pending
+G0184,Need bicycle stand near station,Transport,"Ward 6, Kukatpally, Kochi",Low,Resolved
+G0185,Garbage hasn’t been collected for 15 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 3, Chromepet, Ghaziabad",High,Escalated
+G0186,Lab reports delayed beyond expected time,Healthcare,"Ward 6, Shastri Nagar, Patna",Medium,Escalated
+G0187,Request for library books and study materials,Education,"Ward 16, Andheri East, Ahmedabad",Low,Resolved
+G0188,Shortage of teachers for math and science,Education,"Ward 32, Aliganj, Vadodara",Medium,Pending
+G0189,Auto-rickshaw overcharging in our area,Transport,"Ward 1, Shyamnagar, Mysuru",Medium,Pending
+G0190,Manhole cover missing; open drain dangerous for pedestrians,Drainage & Sewage,"Ward 5, Perungudi, Vadodara",High,Escalated
+G0191,Sewage being released into lake; fish dying,Pollution,"Ward 41, Malleswaram, Madurai",High,Escalated
+G0192,Need shade over assembly area,Education,"Ward 47, Kharadi, Pune",Low,Pending
+G0193,Occasional litter near market area requires attention,Sanitation,"Ward 42, Anna Nagar, Faridabad",Low,Pending
+G0194,School bus often late; causes inconvenience,Education,"Ward 3, Chromepet, Indore",Medium,Pending
+G0195,No water supply for 7 days in our area; residents facing severe hardship,Water Supply,"Ward 35, Rajarhat, Patna",High,Pending
+G0196,Garbage hasn’t been collected for 7 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 18, Sector 21, Madurai",High,Pending
+G0197,Street lights not working on main road for 9 days,Electricity,"Ward 32, Satellite, Varanasi",Medium,Resolved
+G0198,Need periodic cleaning schedule notice for our ward,Sanitation,"Ward 6, Vyttila, Rajkot",Low,Pending
+G0199,Request to conduct air quality monitoring in our ward,Pollution,"Ward 43, Chromepet, Bhubaneswar",Low,Escalated
+G0200,Slow water outflow; drain needs desilting,Drainage & Sewage,"Ward 23, Panampilly Nagar, Bengaluru",Medium,Pending
+G0201,Foul odour from drains in evenings,Drainage & Sewage,"Ward 5, Kharadi, Chandigarh",Medium,Pending
+G0202,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 39, Hadapsar, Gurugram",High,Escalated
+G0203,Chain snatching incidents reported twice this week near market junction,Public Safety,"Ward 37, Rajendra Nagar, Rajkot",High,Pending
+G0204,Request for library books and study materials,Education,"Ward 34, Kukatpally, Chandigarh",Low,Resolved
+G0205,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 32, Perungudi, Amritsar",Medium,Escalated
+G0206,Live wire hanging after storm; immediate action required,Electricity,"Ward 14, Shyamnagar, Thiruvananthapuram",High,Escalated
+G0207,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 12, Newtown, Gurugram",High,Pending
+G0208,Shortage of teachers for math and science,Education,"Ward 20, MG Road, Bhopal",Medium,Pending
+G0209,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 32, Shastri Nagar, Madurai",High,Pending
+G0210,Mid-day meal quality causing food poisoning in students,Education,"Ward 5, Andheri East, Chandigarh",High,Escalated
+G0211,Generators running without silencers near homes,Pollution,"Ward 9, Kandivali West, Chennai",Medium,Pending
+G0212,Street lights not working on main road for 10 days,Electricity,"Ward 50, Sector 62, Noida",Medium,Escalated
+G0213,Meter box door broken; needs replacement,Electricity,"Ward 11, Kandivali West, Kochi",Medium,Resolved
+G0214,Transformer sparking near police chowki; risk of fire,Electricity,"Ward 41, Sahakara Nagar, Nagpur",High,Escalated
+G0215,Burning of leaves causing smoke in neighborhood,Pollution,"Ward 38, Kalyanpur, Surat",Medium,Pending
+G0216,Broken play equipment injuring children in park,Parks & Recreation,"Ward 2, Civil Lines, Bengaluru",High,Escalated
+G0217,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 40, Vijay Nagar, Delhi",High,Escalated
+G0218,Broken desks and benches need repair,Education,"Ward 44, Tollygunge, Bhubaneswar",Medium,Pending
+G0219,Walking track damaged at multiple points,Parks & Recreation,"Ward 31, Patliputra, Coimbatore",Medium,Pending
+G0220,Need awareness drive on plastic ban compliance,Pollution,"Ward 26, Sector 62, Madurai",Low,Resolved
+G0221,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 18, Panampilly Nagar, Visakhapatnam",Medium,Resolved
+G0222,Stormwater drain clogged with silt near primary school,Drainage & Sewage,"Ward 16, MG Road, Ranchi",Medium,Resolved
+G0223,Major drain blockage causing road flooding,Drainage & Sewage,"Ward 30, Madipakkam, Bhubaneswar",High,Pending
+G0224,Broken speed breaker near community hall causing inconvenience,Roads,"Ward 38, Baner, Hyderabad",Medium,Pending
+G0225,Broken play equipment injuring children in park,Parks & Recreation,"Ward 7, Vyttila, Jaipur",High,Pending
+G0226,Accident-prone junction without signals near railway crossing,Transport,"Ward 4, Gorakhpur Colony, Thane",High,Escalated
+G0227,Request to install new speed breaker near school,Roads,"Ward 29, Sahakara Nagar, Nagpur",Low,Resolved
+G0228,School bus often late; causes inconvenience,Education,"Ward 22, Sahakara Nagar, Madurai",Medium,Pending
+G0229,Request to install new speed breaker near school,Roads,"Ward 3, Rajendra Nagar, Jaipur",Low,Resolved
+G0230,Garbage collection is delayed by 9 days in our area,Sanitation,"Ward 9, Kandivali West, Gwalior",Medium,Resolved
+G0231,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 33, Mira Road, Vadodara",Medium,Resolved
+G0232,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 44, Sector 21, Dehradun",Medium,Pending
+G0233,Garbage collection is delayed by 13 days in our area,Sanitation,"Ward 17, Old Town, Jamshedpur",Medium,Pending
+G0234,Meter box door broken; needs replacement,Electricity,"Ward 10, Hadapsar, Visakhapatnam",Medium,Pending
+G0235,Primary health center closed during emergency hours,Healthcare,"Ward 21, Kankarbagh, Surat",High,Escalated
+G0236,Broken desks and benches need repair,Education,"Ward 46, Sector 62, Kanpur",Medium,Resolved
+G0237,Frequent bus cancellations on Route 18 affecting office commuters,Transport,"Ward 21, Anna Nagar, Faridabad",High,Escalated
+G0238,Open borewell spotted near playground posing life threat,Public Safety,"Ward 13, Gachibowli, Nagpur",High,Escalated
+G0239,Water supply limited to 3 hours a day; request extension,Water Supply,"Ward 45, Newtown, Varanasi",Medium,Escalated
+G0240,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 37, Hadapsar, Vadodara",High,Escalated
+G0241,Need benches in waiting area for elderly,Healthcare,"Ward 19, Newtown, Kolkata",Low,Pending
+G0242,Need benches in waiting area for elderly,Healthcare,"Ward 35, Behala, Thane",Low,Resolved
+G0243,Meter reading not updated for last cycle,Water Supply,"Ward 43, Perungudi, Kochi",Low,Resolved
+G0244,Garbage collection is delayed by 3 days in our area,Sanitation,"Ward 7, Hadapsar, Jaipur",Medium,Pending
+G0245,Garbage hasn’t been collected for 8 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 49, Chromepet, Ranchi",High,Escalated
+G0246,Old wooden pole needs upgrade to metal pole,Electricity,"Ward 12, Kankarbagh, Bhopal",Low,Resolved
+G0247,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 3, Indira Nagar, Bhubaneswar",Medium,Resolved
+G0248,Update timings on bus stop display board,Transport,"Ward 9, Mira Road, Faridabad",Low,Resolved
+G0249,Street name boards missing at two junctions,Roads,"Ward 42, Banjara Hills, Bhopal",Low,Resolved
+G0250,Request for library books and study materials,Education,"Ward 28, Mira Road, Ranchi",Low,Pending
+G0251,Garbage hasn’t been collected for 3 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 21, Gachibowli, Mumbai",High,Resolved
+G0252,Street sweeping is irregular; litter piling up near hospital gate,Sanitation,"Ward 38, Gorakhpur Colony, Mumbai",Medium,Pending
+G0253,Need mesh covers to prevent plastic entering drains,Drainage & Sewage,"Ward 30, Andheri East, Lucknow",Low,Pending
+G0254,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 41, Chromepet, Madurai",High,Pending
+G0255,Live wire hanging after storm; immediate action required,Electricity,"Ward 48, Aliganj, Madurai",High,Pending
+G0256,Street sweeping is irregular; litter piling up near police chowki,Sanitation,"Ward 34, Panampilly Nagar, Kanpur",Medium,Resolved
+G0257,Request for speed patrol near school during mornings,Public Safety,"Ward 13, Gorakhpur Colony, Vadodara",Low,Pending
+G0258,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 46, Kalyanpur, Varanasi",Medium,Resolved
+G0259,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 33, Kankarbagh, Faridabad",Medium,Resolved
+G0260,"Dead animal carcass not removed near community hall, posing serious hygiene issues",Sanitation,"Ward 26, Banjara Hills, Mumbai",High,Escalated
+G0261,Water supply limited to 1 hours a day; request extension,Water Supply,"Ward 45, Old City, Vadodara",Medium,Pending
+G0262,Request for more benches and dustbins,Parks & Recreation,"Ward 50, Sector 62, Dehradun",Low,Resolved
+G0263,Thick smoke from factory causing breathing issues,Pollution,"Ward 44, Kharadi, Vadodara",High,Escalated
+G0264,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 47, Whitefield, Mumbai",Medium,Resolved
+G0265,Request for library books and study materials,Education,"Ward 15, Gachibowli, Faridabad",Low,Resolved
+G0266,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 40, Shastri Nagar, Visakhapatnam",Medium,Resolved
+G0267,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 16, Rajendra Nagar, Chandigarh",Medium,Escalated
+G0268,Construction dust not controlled; request water sprinkling,Pollution,"Ward 19, Whitefield, Nashik",Medium,Resolved
+G0269,Broken speed breaker near metro station causing inconvenience,Roads,"Ward 10, Kharadi, Kanpur",Medium,Resolved
+G0270,Garbage hasn’t been collected for 6 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 41, Hadapsar, Noida",High,Escalated
+G0271,Meter reading not updated for last cycle,Water Supply,"Ward 45, Kankarbagh, Dehradun",Low,Resolved
+G0272,Request for more benches and dustbins,Parks & Recreation,"Ward 20, Newtown, Surat",Low,Pending
+G0273,Need mesh covers to prevent plastic entering drains,Drainage & Sewage,"Ward 25, Gachibowli, Patna",Low,Resolved
+G0274,Request for additional street light in dark stretch,Electricity,"Ward 35, Salt Lake, Hyderabad",Low,Resolved
+G0275,Construction dust not controlled; request water sprinkling,Pollution,"Ward 49, Kalyanpur, Thane",Medium,Pending
+G0276,Park lights not working; area dark in evenings,Parks & Recreation,"Ward 14, Salt Lake, Ahmedabad",Medium,Resolved
+G0277,Meter box door broken; needs replacement,Electricity,"Ward 36, Kandivali West, Thiruvananthapuram",Medium,Resolved
+G0278,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 24, Mira Road, Varanasi",Medium,Resolved
+G0279,Walking track damaged at multiple points,Parks & Recreation,"Ward 24, Kandivali West, Dehradun",Medium,Pending
+G0280,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 36, Kalyanpur, Jamshedpur",Medium,Resolved
+G0281,Install drinking water tap in park,Parks & Recreation,"Ward 25, Gorakhpur Colony, Visakhapatnam",Low,Resolved
+G0282,Ambulance response delayed by over 87 minutes for critical case,Healthcare,"Ward 47, Old Town, Varanasi",High,Pending
+G0283,Slow water outflow; drain needs desilting,Drainage & Sewage,"Ward 47, Attapur, Varanasi",Medium,Pending
+G0284,Manhole cover missing; open drain dangerous for pedestrians,Drainage & Sewage,"Ward 49, Indira Nagar, Dehradun",High,Resolved
+G0285,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 33, Patliputra, Madurai",Medium,Pending
+G0286,Illegal dumping of industrial waste near metro station affecting residents,Pollution,"Ward 2, Indira Nagar, Vadodara",High,Escalated
+G0287,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 2, Mira Road, Noida",Medium,Pending
+G0288,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 40, Perungudi, Patna",Medium,Resolved
+G0289,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 30, Gorakhpur Colony, Visakhapatnam",High,Escalated
+G0290,Meter box door broken; needs replacement,Electricity,"Ward 6, Tollygunge, Amritsar",Medium,Resolved
+G0291,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 6, Madipakkam, Noida",High,Escalated
+G0292,Sewage being released into lake; fish dying,Pollution,"Ward 15, Hinjawadi, Nashik",High,Escalated
+G0293,Need shade over assembly area,Education,"Ward 12, Kandivali West, Delhi",Low,Resolved
+G0294,Stormwater drain clogged with silt near metro station,Drainage & Sewage,"Ward 11, Gorakhpur Colony, Visakhapatnam",Medium,Pending
+G0295,Sewage being released into lake; fish dying,Pollution,"Ward 45, Civil Lines, Prayagraj",High,Escalated
+G0296,Water supply limited to 4 hours a day; request extension,Water Supply,"Ward 22, Aliganj, Gwalior",Medium,Pending
+G0297,Faded zebra crossings and lane markings need repainting,Roads,"Ward 29, Madipakkam, Kochi",Medium,Pending
+G0298,Transformer sparking near police chowki; risk of fire,Electricity,"Ward 6, Shyamnagar, Thiruvananthapuram",High,Pending
+G0299,Voltage fluctuations damaging appliances in evening,Electricity,"Ward 48, Malleswaram, Ranchi",Medium,Pending
+G0300,Ambulance response delayed by over 71 minutes for critical case,Healthcare,"Ward 49, Behala, Pune",High,Pending
+G0301,Large potholes on main road near primary school causing accidents,Roads,"Ward 27, Sector 15, Delhi",High,Escalated
+G0302,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 19, Kankarbagh, Amritsar",Medium,Resolved
+G0303,Shortage of teachers for math and science,Education,"Ward 11, Sector 62, Nagpur",Medium,Pending
+G0304,Bus stop lacks shelter and seating,Transport,"Ward 18, Kankarbagh, Bhubaneswar",Medium,Resolved
+G0305,Vaccination camp schedule not communicated properly,Healthcare,"Ward 39, Shyamnagar, Indore",Medium,Resolved
+G0306,Street name boards missing at two junctions,Roads,"Ward 40, Malleswaram, Guwahati",Low,Resolved
+G0307,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 39, Satellite, Indore",Medium,Pending
+G0308,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 37, Gachibowli, Ranchi",High,Resolved
+G0309,Street sweeping is irregular; litter piling up near temple road,Sanitation,"Ward 37, Salt Lake, Jamshedpur",Medium,Pending
+G0310,Open borewell spotted near playground posing life threat,Public Safety,"Ward 46, Hinjawadi, Gurugram",High,Resolved
+G0311,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 9, Vijay Nagar, Bhubaneswar",Medium,Pending
+G0312,Garbage hasn’t been collected for 4 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 29, Aliganj, Ghaziabad",High,Escalated
+G0313,Sewage being released into lake; fish dying,Pollution,"Ward 24, Satellite, Vadodara",High,Resolved
+G0314,Occasional litter near market area requires attention,Sanitation,"Ward 11, Old Town, Gwalior",Low,Escalated
+G0315,Request for library books and study materials,Education,"Ward 7, Indira Nagar, Pune",Low,Pending
+G0316,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 26, Patliputra, Jamshedpur",Medium,Pending
+G0317,Loud late-night gatherings causing disturbance,Public Safety,"Ward 19, Kankarbagh, Kolkata",Medium,Resolved
+G0318,Large potholes on main road near market junction causing accidents,Roads,"Ward 34, Rajarhat, Mysuru",High,Escalated
+G0319,Water pipeline burst flooding houses near primary school,Water Supply,"Ward 20, Rajendra Nagar, Ahmedabad",High,Pending
+G0320,Large potholes on main road near railway crossing causing accidents,Roads,"Ward 34, Anna Nagar, Thane",High,Pending
+G0321,Burning of leaves causing smoke in neighborhood,Pollution,"Ward 41, Anna Nagar, Bhopal",Medium,Pending
+G0322,School bus often late; causes inconvenience,Education,"Ward 25, Indira Nagar, Coimbatore",Medium,Pending
+G0323,Park lights not working; area dark in evenings,Parks & Recreation,"Ward 35, Anna Nagar, Madurai",Medium,Pending
+G0324,Severe ceiling leak in classroom during rains,Education,"Ward 34, Vijay Nagar, Ranchi",High,Pending
+G0325,Place more signage against littering in market,Pollution,"Ward 30, Shyamnagar, Bhopal",Low,Resolved
+G0326,Loud late-night gatherings causing disturbance,Public Safety,"Ward 21, Sector 21, Visakhapatnam",Medium,Resolved
+G0327,Walking track damaged at multiple points,Parks & Recreation,"Ward 27, Aliganj, Jaipur",Medium,Resolved
+G0328,Garbage collection is delayed by 4 days in our area,Sanitation,"Ward 36, MG Road, Varanasi",Medium,Escalated
+G0329,Broken desks and benches need repair,Education,"Ward 23, Indira Nagar, Varanasi",Medium,Resolved
+G0330,Large potholes on main road near bus depot causing accidents,Roads,"Ward 27, Newtown, Gurugram",High,Pending
+G0331,Street lights not working on main road for 11 days,Electricity,"Ward 3, Behala, Kochi",Medium,Resolved
+G0332,Garbage collection is delayed by 14 days in our area,Sanitation,"Ward 36, Mira Road, Ahmedabad",Medium,Resolved
+G0333,Sewage being released into lake; fish dying,Pollution,"Ward 49, Panampilly Nagar, Vadodara",High,Escalated
+G0334,Illegal dumping of industrial waste near hospital gate affecting residents,Pollution,"Ward 29, Banjara Hills, Mysuru",High,Escalated
+G0335,Broken play equipment injuring children in park,Parks & Recreation,"Ward 46, Shyamnagar, Noida",High,Pending
+G0336,Primary health center closed during emergency hours,Healthcare,"Ward 37, Baner, Vadodara",High,Pending
+G0337,Need planting of shade trees around periphery,Parks & Recreation,"Ward 19, Gorakhpur Colony, Nagpur",Low,Resolved
+G0338,Water supply limited to 4 hours a day; request extension,Water Supply,"Ward 42, Sector 62, Jaipur",Medium,Resolved
+G0339,Auto-rickshaw overcharging in our area,Transport,"Ward 32, DLF Phase 3, Nashik",Medium,Resolved
+G0340,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 41, Civil Lines, Chandigarh",High,Escalated
+G0341,Last-mile connectivity issues from metro station,Transport,"Ward 38, Indira Nagar, Kolkata",Medium,Pending
+G0342,Loud late-night gatherings causing disturbance,Public Safety,"Ward 14, Vyttila, Coimbatore",Medium,Pending
+G0343,Water pipeline burst flooding houses near temple road,Water Supply,"Ward 37, Madipakkam, Guwahati",High,Escalated
+G0344,Meter box door broken; needs replacement,Electricity,"Ward 11, Panampilly Nagar, Faridabad",Medium,Resolved
+G0345,Voltage fluctuations damaging appliances in evening,Electricity,"Ward 11, Behala, Kolkata",Medium,Pending
+G0346,Water supply limited to 3 hours a day; request extension,Water Supply,"Ward 4, Tollygunge, Bhubaneswar",Medium,Pending
+G0347,Water supply limited to 1 hours a day; request extension,Water Supply,"Ward 1, Hinjawadi, Ghaziabad",Medium,Pending
+G0348,Primary health center closed during emergency hours,Healthcare,"Ward 45, Miyapur, Ahmedabad",High,Pending
+G0349,Vaccination camp schedule not communicated properly,Healthcare,"Ward 47, Sector 15, Pune",Medium,Pending
+G0350,Street lights not working on main road for 4 days,Electricity,"Ward 5, Perungudi, Nashik",Medium,Resolved
+G0351,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 41, DLF Phase 3, Dehradun",Medium,Pending
+G0352,Occasional litter near market area requires attention,Sanitation,"Ward 49, Sector 21, Jamshedpur",Low,Resolved
+G0353,Meter box door broken; needs replacement,Electricity,"Ward 18, Old Town, Kolkata",Medium,Pending
+G0354,Primary health center closed during emergency hours,Healthcare,"Ward 43, Andheri East, Coimbatore",High,Escalated
+G0355,Shortage of essential medicines for chronic patients,Healthcare,"Ward 16, Madipakkam, Amritsar",High,Pending
+G0356,Auto-rickshaw overcharging in our area,Transport,"Ward 24, Kandivali West, Jaipur",Medium,Resolved
+G0357,Thick smoke from factory causing breathing issues,Pollution,"Ward 2, Kalyanpur, Chennai",High,Escalated
+G0358,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 19, Vijay Nagar, Prayagraj",Medium,Pending
+G0359,Need shade over assembly area,Education,"Ward 18, Civil Lines, Bhubaneswar",Low,Pending
+G0360,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 26, Kalyanpur, Chennai",Medium,Escalated
+G0361,Street sweeping is irregular; litter piling up near hospital gate,Sanitation,"Ward 6, Vyttila, Ahmedabad",Medium,Escalated
+G0362,Street lights not working on main road for 2 days,Electricity,"Ward 8, Indira Nagar, Jaipur",Medium,Pending
+G0363,Loud late-night gatherings causing disturbance,Public Safety,"Ward 11, Kukatpally, Jaipur",Medium,Pending
+G0364,Water supply limited to 1 hours a day; request extension,Water Supply,"Ward 18, Perungudi, Chennai",Medium,Pending
+G0365,Need bicycle stand near station,Transport,"Ward 24, Model Town, Varanasi",Low,Resolved
+G0366,Water supply limited to 3 hours a day; request extension,Water Supply,"Ward 15, Mira Road, Mumbai",Medium,Resolved
+G0367,Request for periodic drain cleaning schedule,Drainage & Sewage,"Ward 10, Anna Nagar, Bengaluru",Low,Resolved
+G0368,Street light timer needs adjustment,Electricity,"Ward 18, Old City, Nashik",Low,Resolved
+G0369,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 34, Rajendra Nagar, Chandigarh",High,Pending
+G0370,Large potholes on main road near playground causing accidents,Roads,"Ward 36, Patliputra, Mumbai",High,Escalated
+G0371,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 30, Kukatpally, Jamshedpur",High,Escalated
+G0372,Ambulance response delayed by over 25 minutes for critical case,Healthcare,"Ward 27, Shastri Nagar, Kochi",High,Escalated
+G0373,Sewage being released into lake; fish dying,Pollution,"Ward 49, Kharadi, Amritsar",High,Escalated
+G0374,Last-mile connectivity issues from metro station,Transport,"Ward 4, DLF Phase 3, Nagpur",Medium,Resolved
+G0375,Garbage hasn’t been collected for 15 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 30, Civil Lines, Jamshedpur",High,Pending
+G0376,Illegal dumping of industrial waste near police chowki affecting residents,Pollution,"Ward 28, Kharadi, Jaipur",High,Pending
+G0377,Request for new bus route through our colony,Transport,"Ward 21, Panampilly Nagar, Nagpur",Low,Pending
+G0378,No water supply for 4 days in our area; residents facing severe hardship,Water Supply,"Ward 11, Panampilly Nagar, Faridabad",High,Escalated
+G0379,Need benches in waiting area for elderly,Healthcare,"Ward 20, Patliputra, Patna",Low,Resolved
+G0380,Frequent bus cancellations on Route 5C affecting office commuters,Transport,"Ward 14, Kandivali West, Surat",High,Resolved
+G0381,Frequent power cuts 8 times a day; patient on medical equipment affected,Electricity,"Ward 17, Anna Nagar, Delhi",High,Escalated
+G0382,Bus stop lacks shelter and seating,Transport,"Ward 7, Sector 62, Ahmedabad",Medium,Pending
+G0383,Auto-rickshaw overcharging in our area,Transport,"Ward 26, Kukatpally, Kolkata",Medium,Pending
+G0384,Sports equipment request pending,Education,"Ward 13, Old Town, Gurugram",Low,Resolved
+G0385,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 30, Model Town, Lucknow",Medium,Pending
+G0386,Signboards for departments need updating,Healthcare,"Ward 25, Hadapsar, Noida",Low,Resolved
+G0387,Manhole cover missing; open drain dangerous for pedestrians,Drainage & Sewage,"Ward 10, Rajendra Nagar, Gwalior",High,Pending
+G0388,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 36, Rajarhat, Hyderabad",High,Escalated
+G0389,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 41, Attapur, Delhi",Medium,Resolved
+G0390,Need benches in waiting area for elderly,Healthcare,"Ward 21, Malleswaram, Nagpur",Low,Resolved
+G0391,Request for new water connection in recently built lane,Water Supply,"Ward 4, Rajarhat, Kanpur",Low,Resolved
+G0392,Vaccination camp schedule not communicated properly,Healthcare,"Ward 18, Attapur, Hyderabad",Medium,Pending
+G0393,Burning of leaves causing smoke in neighborhood,Pollution,"Ward 12, Gachibowli, Jamshedpur",Medium,Pending
+G0394,Broken desks and benches need repair,Education,"Ward 37, Salt Lake, Varanasi",Medium,Pending
+G0395,Live wire hanging after storm; immediate action required,Electricity,"Ward 15, Aliganj, Kochi",High,Pending
+G0396,Request for library books and study materials,Education,"Ward 9, Miyapur, Bhopal",Low,Escalated
+G0397,Street name boards missing at two junctions,Roads,"Ward 5, Kukatpally, Chandigarh",Low,Resolved
+G0398,Foul odour from drains in evenings,Drainage & Sewage,"Ward 47, Vyttila, Varanasi",Medium,Resolved
+G0399,Water supply limited to 3 hours a day; request extension,Water Supply,"Ward 25, Andheri East, Thiruvananthapuram",Medium,Pending
+G0400,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 12, Aliganj, Ranchi",Medium,Resolved
+G0401,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 22, Old City, Visakhapatnam",High,Escalated
+G0402,Schedule for tanker supply not communicated properly,Water Supply,"Ward 29, Indira Nagar, Patna",Low,Resolved
+G0403,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 47, Indira Nagar, Hyderabad",Medium,Pending
+G0404,Need periodic cleaning schedule notice for our ward,Sanitation,"Ward 25, Baner, Vadodara",Low,Pending
+G0405,Water pipeline burst flooding houses near primary school,Water Supply,"Ward 5, Rajendra Nagar, Thiruvananthapuram",High,Escalated
+G0406,Request for more benches and dustbins,Parks & Recreation,"Ward 25, MG Road, Chennai",Low,Resolved
+G0407,Loud late-night gatherings causing disturbance,Public Safety,"Ward 28, Old Town, Lucknow",Medium,Pending
+G0408,Contaminated water with foul smell causing stomach issues,Water Supply,"Ward 13, Kankarbagh, Thane",High,Pending
+G0409,Place more signage against littering in market,Pollution,"Ward 7, Model Town, Chandigarh",Low,Resolved
+G0410,Shortage of essential medicines for chronic patients,Healthcare,"Ward 1, Vyttila, Kolkata",High,Pending
+G0411,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 11, Vijay Nagar, Thiruvananthapuram",High,Escalated
+G0412,Request for organizing health awareness camp,Healthcare,"Ward 32, Kharadi, Patna",Low,Escalated
+G0413,Request to install new speed breaker near school,Roads,"Ward 12, Panampilly Nagar, Bengaluru",Low,Resolved
+G0414,Broken speed breaker near playground causing inconvenience,Roads,"Ward 10, Satellite, Pune",Medium,Pending
+G0415,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 36, Model Town, Amritsar",Medium,Pending
+G0416,Foul odour from drains in evenings,Drainage & Sewage,"Ward 31, Andheri East, Kolkata",Medium,Pending
+G0417,Severe ceiling leak in classroom during rains,Education,"Ward 12, MG Road, Coimbatore",High,Pending
+G0418,Illegal dumping of industrial waste near market junction affecting residents,Pollution,"Ward 13, Vijay Nagar, Surat",High,Escalated
+G0419,Meter box door broken; needs replacement,Electricity,"Ward 36, Tollygunge, Thane",Medium,Pending
+G0420,Construction dust not controlled; request water sprinkling,Pollution,"Ward 8, Kankarbagh, Surat",Medium,Escalated
+G0421,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 19, Attapur, Mysuru",Medium,Resolved
+G0422,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 3, Anna Nagar, Nagpur",Medium,Resolved
+G0423,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 22, Satellite, Visakhapatnam",High,Pending
+G0424,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 20, Behala, Varanasi",Medium,Resolved
+G0425,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 50, Kandivali West, Nagpur",High,Pending
+G0426,Garbage collection is delayed by 12 days in our area,Sanitation,"Ward 14, Kankarbagh, Varanasi",Medium,Pending
+G0427,Water supply limited to 2 hours a day; request extension,Water Supply,"Ward 46, Mira Road, Chandigarh",Medium,Pending
+G0428,Request for additional dustbin near police chowki,Sanitation,"Ward 4, Gachibowli, Bengaluru",Low,Pending
+G0429,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 30, Mira Road, Chandigarh",Medium,Pending
+G0430,Live wire hanging after storm; immediate action required,Electricity,"Ward 39, Panampilly Nagar, Bhopal",High,Escalated
+G0431,Ambulance response delayed by over 58 minutes for critical case,Healthcare,"Ward 48, Satellite, Kolkata",High,Escalated
+G0432,Walking track damaged at multiple points,Parks & Recreation,"Ward 15, Old Town, Kochi",Medium,Pending
+G0433,Generators running without silencers near homes,Pollution,"Ward 50, Hadapsar, Mumbai",Medium,Resolved
+G0434,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 39, Andheri East, Nagpur",High,Resolved
+G0435,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 30, Andheri East, Kanpur",High,Pending
+G0436,Meter box door broken; needs replacement,Electricity,"Ward 36, Old Town, Rajkot",Medium,Resolved
+G0437,Large tree branch about to fall near walkway,Parks & Recreation,"Ward 22, Behala, Ranchi",High,Pending
+G0438,Need bicycle stand near station,Transport,"Ward 34, Gachibowli, Hyderabad",Low,Resolved
+G0439,Garbage collection is delayed by 7 days in our area,Sanitation,"Ward 42, Madipakkam, Thiruvananthapuram",Medium,Pending
+G0440,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 22, Newtown, Kochi",High,Pending
+G0441,Live wire hanging after storm; immediate action required,Electricity,"Ward 33, Andheri East, Lucknow",High,Resolved
+G0442,Sports equipment request pending,Education,"Ward 48, Banjara Hills, Thane",Low,Pending
+G0443,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 48, Andheri East, Dehradun",Medium,Resolved
+G0444,Walking track damaged at multiple points,Parks & Recreation,"Ward 31, Model Town, Jamshedpur",Medium,Pending
+G0445,Signboards for departments need updating,Healthcare,"Ward 44, Malleswaram, Kanpur",Low,Pending
+G0446,Street name boards missing at two junctions,Roads,"Ward 22, Kankarbagh, Nashik",Low,Resolved
+G0447,Old wooden pole needs upgrade to metal pole,Electricity,"Ward 22, Vijay Nagar, Bhopal",Low,Resolved
+G0448,Street lights not working on main road for 9 days,Electricity,"Ward 37, MG Road, Varanasi",Medium,Pending
+G0449,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 31, Malleswaram, Mumbai",Medium,Pending
+G0450,Illegal dumping of industrial waste near police chowki affecting residents,Pollution,"Ward 49, Perungudi, Indore",High,Escalated
+G0451,Burning of leaves causing smoke in neighborhood,Pollution,"Ward 20, Sector 62, Pune",Medium,Pending
+G0452,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 20, Chromepet, Faridabad",Medium,Pending
+G0453,Meter box door broken; needs replacement,Electricity,"Ward 22, Madipakkam, Mysuru",Medium,Pending
+G0454,Request for library books and study materials,Education,"Ward 47, Sector 62, Coimbatore",Low,Resolved
+G0455,Shortage of essential medicines for chronic patients,Healthcare,"Ward 46, Old Town, Bengaluru",High,Pending
+G0456,Broken speed breaker near temple road causing inconvenience,Roads,"Ward 43, Sector 15, Delhi",Medium,Pending
+G0457,Frequent bus cancellations on Route 42 affecting office commuters,Transport,"Ward 31, Satellite, Surat",High,Escalated
+G0458,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 40, Aliganj, Jaipur",Medium,Escalated
+G0459,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 7, Madipakkam, Indore",High,Pending
+G0460,Sewage being released into lake; fish dying,Pollution,"Ward 19, MG Road, Bengaluru",High,Escalated
+G0461,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 1, Indira Nagar, Kolkata",High,Escalated
+G0462,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 5, Sector 15, Patna",Medium,Pending
+G0463,School bus often late; causes inconvenience,Education,"Ward 7, Anna Nagar, Bengaluru",Medium,Pending
+G0464,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 7, Rajendra Nagar, Mumbai",Medium,Escalated
+G0465,Request for new bus route through our colony,Transport,"Ward 47, Civil Lines, Madurai",Low,Resolved
+G0466,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 25, Satellite, Ghaziabad",Medium,Resolved
+G0467,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 27, Kalyanpur, Ghaziabad",High,Escalated
+G0468,Reflective road studs required on service road,Roads,"Ward 44, Sector 62, Ghaziabad",Low,Pending
+G0469,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 42, Kandivali West, Mumbai",High,Escalated
+G0470,Street light timer needs adjustment,Electricity,"Ward 34, Perungudi, Gwalior",Low,Resolved
+G0471,Frequent bus cancellations on Route 63 affecting office commuters,Transport,"Ward 43, Hadapsar, Amritsar",High,Pending
+G0472,Request for periodic drain cleaning schedule,Drainage & Sewage,"Ward 33, Rajarhat, Varanasi",Low,Resolved
+G0473,Frequent power cuts 4 times a day; patient on medical equipment affected,Electricity,"Ward 18, Model Town, Prayagraj",High,Escalated
+G0474,Request for additional dustbin near police chowki,Sanitation,"Ward 30, Panampilly Nagar, Nashik",Low,Resolved
+G0475,Slow water outflow; drain needs desilting,Drainage & Sewage,"Ward 32, Old Town, Delhi",Medium,Pending
+G0476,Request for CCTV installation at market junction,Public Safety,"Ward 33, Sahakara Nagar, Coimbatore",Low,Resolved
+G0477,"Dead animal carcass not removed near playground, posing serious hygiene issues",Sanitation,"Ward 22, Sahakara Nagar, Gwalior",High,Escalated
+G0478,Generators running without silencers near homes,Pollution,"Ward 8, Sector 15, Kochi",Medium,Resolved
+G0479,Request to conduct air quality monitoring in our ward,Pollution,"Ward 45, Sector 15, Bengaluru",Low,Resolved
+G0480,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 40, Salt Lake, Indore",Medium,Pending
+G0481,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 7, Kankarbagh, Bengaluru",Medium,Resolved
+G0482,Garbage collection is delayed by 14 days in our area,Sanitation,"Ward 9, Madipakkam, Mumbai",Medium,Pending
+G0483,Faded zebra crossings and lane markings need repainting,Roads,"Ward 45, Kalyanpur, Bhopal",Medium,Pending
+G0484,Foul odour from drains in evenings,Drainage & Sewage,"Ward 27, Aliganj, Visakhapatnam",Medium,Pending
+G0485,Street lights not working on main road for 6 days,Electricity,"Ward 27, Aliganj, Prayagraj",Medium,Pending
+G0486,Need more signage for no-parking zone,Public Safety,"Ward 40, Newtown, Thiruvananthapuram",Low,Pending
+G0487,Large tree branch about to fall near walkway,Parks & Recreation,"Ward 46, Sector 21, Mysuru",High,Resolved
+G0488,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 28, Indira Nagar, Kanpur",High,Escalated
+G0489,Request for library books and study materials,Education,"Ward 13, Behala, Lucknow",Low,Resolved
+G0490,Schedule for tanker supply not communicated properly,Water Supply,"Ward 14, Attapur, Bengaluru",Low,Pending
+G0491,Street sweeping is irregular; litter piling up near playground,Sanitation,"Ward 16, Mira Road, Thiruvananthapuram",Medium,Escalated
+G0492,Loud late-night gatherings causing disturbance,Public Safety,"Ward 36, Model Town, Mumbai",Medium,Resolved
+G0493,Mid-day meal quality causing food poisoning in students,Education,"Ward 49, Kalyanpur, Vadodara",High,Pending
+G0494,Mid-day meal quality causing food poisoning in students,Education,"Ward 12, Hadapsar, Chennai",High,Pending
+G0495,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 28, Behala, Thane",Medium,Pending
+G0496,Broken speed breaker near market junction causing inconvenience,Roads,"Ward 30, Newtown, Surat",Medium,Resolved
+G0497,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 32, Gorakhpur Colony, Thane",Medium,Resolved
+G0498,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 12, Perungudi, Chennai",High,Escalated
+G0499,Small drain needs covering near park,Drainage & Sewage,"Ward 15, Hinjawadi, Guwahati",Low,Resolved
+G0500,Need periodic cleaning schedule notice for our ward,Sanitation,"Ward 8, Kharadi, Mysuru",Low,Resolved
+G0501,Construction dust not controlled; request water sprinkling,Pollution,"Ward 25, Sector 21, Amritsar",Medium,Resolved
+G0502,Street lights not working on main road for 6 days,Electricity,"Ward 33, Mira Road, Gurugram",Medium,Pending
+G0503,Transformer sparking near community hall; risk of fire,Electricity,"Ward 6, Sector 15, Lucknow",High,Pending
+G0504,Sports equipment request pending,Education,"Ward 44, Vyttila, Pune",Low,Resolved
+G0505,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 48, Hadapsar, Surat",Medium,Pending
+G0506,Boundary wall broken at government school posing safety risk,Education,"Ward 4, Anna Nagar, Patna",High,Pending
+G0507,Meter reading not updated for last cycle,Water Supply,"Ward 25, Panampilly Nagar, Chandigarh",Low,Resolved
+G0508,Need periodic cleaning schedule notice for our ward,Sanitation,"Ward 42, Shyamnagar, Chennai",Low,Escalated
+G0509,Meter reading not updated for last cycle,Water Supply,"Ward 7, Chromepet, Bhubaneswar",Low,Pending
+G0510,Lab reports delayed beyond expected time,Healthcare,"Ward 43, Shastri Nagar, Ghaziabad",Medium,Pending
+G0511,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 41, DLF Phase 3, Bhubaneswar",Medium,Pending
+G0512,Lab reports delayed beyond expected time,Healthcare,"Ward 1, Gorakhpur Colony, Rajkot",Medium,Resolved
+G0513,Need shade over assembly area,Education,"Ward 14, Kankarbagh, Prayagraj",Low,Resolved
+G0514,Request for additional dustbin near market junction,Sanitation,"Ward 12, Kharadi, Nashik",Low,Escalated
+G0515,Frequent bus cancellations on Route 42 affecting office commuters,Transport,"Ward 17, Sector 15, Indore",High,Escalated
+G0516,Sewage being released into lake; fish dying,Pollution,"Ward 7, Chromepet, Gwalior",High,Pending
+G0517,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 45, Kalyanpur, Surat",Medium,Resolved
+G0518,Update timings on bus stop display board,Transport,"Ward 1, Kandivali West, Visakhapatnam",Low,Resolved
+G0519,Request to install new speed breaker near school,Roads,"Ward 31, Patliputra, Gurugram",Low,Resolved
+G0520,Thick smoke from factory causing breathing issues,Pollution,"Ward 18, Sector 62, Vadodara",High,Escalated
+G0521,Voltage fluctuations damaging appliances in evening,Electricity,"Ward 2, Mira Road, Delhi",Medium,Pending
+G0522,Meter box door broken; needs replacement,Electricity,"Ward 35, Attapur, Ghaziabad",Medium,Resolved
+G0523,Place more signage against littering in market,Pollution,"Ward 9, Patliputra, Prayagraj",Low,Resolved
+G0524,Reflective road studs required on service road,Roads,"Ward 40, Hadapsar, Lucknow",Low,Resolved
+G0525,Install drinking water tap in park,Parks & Recreation,"Ward 48, Rajarhat, Mysuru",Low,Resolved
+G0526,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 24, Whitefield, Bengaluru",Medium,Resolved
+G0527,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 30, Rajendra Nagar, Bengaluru",Medium,Resolved
+G0528,Large tree branch about to fall near walkway,Parks & Recreation,"Ward 38, Attapur, Nashik",High,Escalated
+G0529,Manhole cover missing; open drain dangerous for pedestrians,Drainage & Sewage,"Ward 34, Banjara Hills, Amritsar",High,Escalated
+G0530,Request for new bus route through our colony,Transport,"Ward 39, Indira Nagar, Prayagraj",Low,Pending
+G0531,Request for periodic drain cleaning schedule,Drainage & Sewage,"Ward 14, DLF Phase 3, Bhopal",Low,Resolved
+G0532,Request to install new speed breaker near school,Roads,"Ward 27, Miyapur, Ahmedabad",Low,Resolved
+G0533,Need awareness drive on plastic ban compliance,Pollution,"Ward 2, Gachibowli, Bengaluru",Low,Pending
+G0534,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 3, Gorakhpur Colony, Surat",Medium,Pending
+G0535,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 47, Kharadi, Thiruvananthapuram",Medium,Resolved
+G0536,Request for new bus route through our colony,Transport,"Ward 15, Kankarbagh, Rajkot",Low,Resolved
+G0537,Request for CCTV installation at market junction,Public Safety,"Ward 17, MG Road, Guwahati",Low,Pending
+G0538,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 9, Sector 15, Delhi",High,Escalated
+G0539,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 12, Rajarhat, Gwalior",Medium,Pending
+G0540,Contaminated water with foul smell causing stomach issues,Water Supply,"Ward 43, Sector 62, Rajkot",High,Pending
+G0541,Sports equipment request pending,Education,"Ward 24, Rajendra Nagar, Kanpur",Low,Pending
+G0542,Broken desks and benches need repair,Education,"Ward 28, Sector 62, Patna",Medium,Resolved
+G0543,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 17, Salt Lake, Mumbai",High,Escalated
+G0544,Garbage collection is delayed by 10 days in our area,Sanitation,"Ward 25, Old Town, Coimbatore",Medium,Pending
+G0545,Foul odour from drains in evenings,Drainage & Sewage,"Ward 42, Kalyanpur, Patna",Medium,Escalated
+G0546,Street sweeping is irregular; litter piling up near police chowki,Sanitation,"Ward 44, Tollygunge, Coimbatore",Medium,Pending
+G0547,Accident-prone junction without signals near police chowki,Transport,"Ward 36, Sahakara Nagar, Ghaziabad",High,Escalated
+G0548,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 43, Sector 21, Kochi",Medium,Resolved
+G0549,Vaccination camp schedule not communicated properly,Healthcare,"Ward 11, Malleswaram, Mumbai",Medium,Pending
+G0550,Voltage fluctuations damaging appliances in evening,Electricity,"Ward 17, Whitefield, Madurai",Medium,Resolved
+G0551,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 46, Aliganj, Hyderabad",Medium,Pending
+G0552,Request for periodic drain cleaning schedule,Drainage & Sewage,"Ward 13, Rajendra Nagar, Rajkot",Low,Resolved
+G0553,Foul odour from drains in evenings,Drainage & Sewage,"Ward 24, Gachibowli, Mumbai",Medium,Pending
+G0554,Burning of leaves causing smoke in neighborhood,Pollution,"Ward 26, Kalyanpur, Indore",Medium,Pending
+G0555,Meter reading not updated for last cycle,Water Supply,"Ward 47, Sahakara Nagar, Jamshedpur",Low,Resolved
+G0556,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 30, Tollygunge, Nashik",Medium,Resolved
+G0557,Illegal dumping of industrial waste near temple road affecting residents,Pollution,"Ward 33, Chromepet, Guwahati",High,Escalated
+G0558,Chain snatching incidents reported twice this week near police chowki,Public Safety,"Ward 25, Gorakhpur Colony, Ghaziabad",High,Pending
+G0559,Park lights not working; area dark in evenings,Parks & Recreation,"Ward 31, Sector 21, Patna",Medium,Resolved
+G0560,Voltage fluctuations damaging appliances in evening,Electricity,"Ward 21, Kankarbagh, Mysuru",Medium,Pending
+G0561,School bus often late; causes inconvenience,Education,"Ward 6, Tollygunge, Guwahati",Medium,Pending
+G0562,Primary health center closed during emergency hours,Healthcare,"Ward 37, Behala, Bhopal",High,Escalated
+G0563,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 17, Hinjawadi, Kochi",High,Escalated
+G0564,Primary health center closed during emergency hours,Healthcare,"Ward 8, Civil Lines, Varanasi",High,Escalated
+G0565,School bus often late; causes inconvenience,Education,"Ward 40, Kandivali West, Varanasi",Medium,Pending
+G0566,Lab reports delayed beyond expected time,Healthcare,"Ward 49, Gorakhpur Colony, Jaipur",Medium,Resolved
+G0567,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 33, Baner, Chandigarh",Medium,Resolved
+G0568,School bus often late; causes inconvenience,Education,"Ward 1, Hadapsar, Coimbatore",Medium,Resolved
+G0569,Schedule for tanker supply not communicated properly,Water Supply,"Ward 12, Sahakara Nagar, Patna",Low,Pending
+G0570,Chain snatching incidents reported twice this week near temple road,Public Safety,"Ward 32, Vyttila, Coimbatore",High,Escalated
+G0571,Street sweeping is irregular; litter piling up near railway crossing,Sanitation,"Ward 12, Gorakhpur Colony, Jaipur",Medium,Pending
+G0572,Last-mile connectivity issues from metro station,Transport,"Ward 25, Salt Lake, Surat",Medium,Resolved
+G0573,Last-mile connectivity issues from metro station,Transport,"Ward 32, Sector 62, Kanpur",Medium,Pending
+G0574,Meter box door broken; needs replacement,Electricity,"Ward 26, Sector 15, Lucknow",Medium,Pending
+G0575,Request for new water connection in recently built lane,Water Supply,"Ward 29, Miyapur, Patna",Low,Resolved
+G0576,Need periodic cleaning schedule notice for our ward,Sanitation,"Ward 27, Sector 21, Mysuru",Low,Resolved
+G0577,Shortage of essential medicines for chronic patients,Healthcare,"Ward 21, Hadapsar, Prayagraj",High,Pending
+G0578,Need awareness drive on plastic ban compliance,Pollution,"Ward 11, Vijay Nagar, Guwahati",Low,Pending
+G0579,Broken desks and benches need repair,Education,"Ward 22, Whitefield, Ranchi",Medium,Pending
+G0580,Severe ceiling leak in classroom during rains,Education,"Ward 50, Kukatpally, Jamshedpur",High,Pending
+G0581,Faded zebra crossings and lane markings need repainting,Roads,"Ward 47, Gachibowli, Patna",Medium,Pending
+G0582,Update timings on bus stop display board,Transport,"Ward 5, Rajarhat, Thane",Low,Resolved
+G0583,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 40, DLF Phase 3, Kolkata",Medium,Resolved
+G0584,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 29, Vijay Nagar, Jaipur",High,Escalated
+G0585,Voltage fluctuations damaging appliances in evening,Electricity,"Ward 21, Rajarhat, Faridabad",Medium,Pending
+G0586,"Dead animal carcass not removed near temple road, posing serious hygiene issues",Sanitation,"Ward 38, Aliganj, Faridabad",High,Pending
+G0587,Contaminated water with foul smell causing stomach issues,Water Supply,"Ward 35, Whitefield, Kolkata",High,Escalated
+G0588,Water pipeline burst flooding houses near temple road,Water Supply,"Ward 1, Indira Nagar, Kanpur",High,Resolved
+G0589,No water supply for 9 days in our area; residents facing severe hardship,Water Supply,"Ward 49, Rajarhat, Bhubaneswar",High,Escalated
+G0590,Broken play equipment injuring children in park,Parks & Recreation,"Ward 13, Kankarbagh, Thane",High,Pending
+G0591,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 17, Civil Lines, Noida",High,Pending
+G0592,Loud late-night gatherings causing disturbance,Public Safety,"Ward 27, Salt Lake, Chennai",Medium,Pending
+G0593,Large potholes on main road near market junction causing accidents,Roads,"Ward 18, Satellite, Gwalior",High,Escalated
+G0594,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 12, Sector 15, Thiruvananthapuram",High,Escalated
+G0595,Old wooden pole needs upgrade to metal pole,Electricity,"Ward 10, Indira Nagar, Varanasi",Low,Pending
+G0596,Stormwater drain clogged with silt near railway crossing,Drainage & Sewage,"Ward 45, Rajendra Nagar, Guwahati",Medium,Pending
+G0597,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 12, Salt Lake, Patna",Medium,Pending
+G0598,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 16, Rajendra Nagar, Indore",High,Pending
+G0599,Thick smoke from factory causing breathing issues,Pollution,"Ward 44, Andheri East, Ranchi",High,Escalated
+G0600,Garbage hasn’t been collected for 10 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 41, Andheri East, Indore",High,Escalated
+G0601,Water pipeline burst flooding houses near community hall,Water Supply,"Ward 41, Vyttila, Ranchi",High,Escalated
+G0602,Broken play equipment injuring children in park,Parks & Recreation,"Ward 1, Rajendra Nagar, Jamshedpur",High,Escalated
+G0603,Contaminated water with foul smell causing stomach issues,Water Supply,"Ward 16, MG Road, Varanasi",High,Pending
+G0604,Chain snatching incidents reported twice this week near metro station,Public Safety,"Ward 42, DLF Phase 3, Vadodara",High,Pending
+G0605,Garbage hasn’t been collected for 5 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 29, Salt Lake, Delhi",High,Escalated
+G0606,Garbage collection is delayed by 13 days in our area,Sanitation,"Ward 32, Newtown, Gurugram",Medium,Pending
+G0607,Large tree branch about to fall near walkway,Parks & Recreation,"Ward 35, Baner, Ranchi",High,Escalated
+G0608,Loud late-night gatherings causing disturbance,Public Safety,"Ward 29, Chromepet, Patna",Medium,Pending
+G0609,Meter box door broken; needs replacement,Electricity,"Ward 2, Shyamnagar, Madurai",Medium,Resolved
+G0610,Garbage collection is delayed by 13 days in our area,Sanitation,"Ward 13, Perungudi, Varanasi",Medium,Resolved
+G0611,Sewage being released into lake; fish dying,Pollution,"Ward 8, Sector 15, Kanpur",High,Pending
+G0612,Generators running without silencers near homes,Pollution,"Ward 13, Sector 15, Varanasi",Medium,Pending
+G0613,Voltage fluctuations damaging appliances in evening,Electricity,"Ward 34, Shyamnagar, Jamshedpur",Medium,Pending
+G0614,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 42, Madipakkam, Kolkata",High,Resolved
+G0615,Schedule for tanker supply not communicated properly,Water Supply,"Ward 40, Behala, Kanpur",Low,Resolved
+G0616,Request to install new speed breaker near school,Roads,"Ward 7, Whitefield, Vadodara",Low,Resolved
+G0617,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 36, Sahakara Nagar, Dehradun",High,Resolved
+G0618,Shortage of essential medicines for chronic patients,Healthcare,"Ward 45, Kharadi, Noida",High,Escalated
+G0619,Request to install new speed breaker near school,Roads,"Ward 43, MG Road, Vadodara",Low,Resolved
+G0620,Water supply limited to 3 hours a day; request extension,Water Supply,"Ward 49, Vijay Nagar, Noida",Medium,Pending
+G0621,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 24, Panampilly Nagar, Gurugram",High,Pending
+G0622,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 34, Sector 62, Bhubaneswar",High,Escalated
+G0623,Park lights not working; area dark in evenings,Parks & Recreation,"Ward 36, Mira Road, Thane",Medium,Resolved
+G0624,Garbage collection is delayed by 3 days in our area,Sanitation,"Ward 10, Sector 62, Patna",Medium,Resolved
+G0625,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 37, Tollygunge, Nashik",Medium,Pending
+G0626,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 45, Satellite, Nashik",Medium,Pending
+G0627,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 6, Model Town, Guwahati",Medium,Escalated
+G0628,Bus stop lacks shelter and seating,Transport,"Ward 41, Vijay Nagar, Amritsar",Medium,Resolved
+G0629,Chain snatching incidents reported twice this week near temple road,Public Safety,"Ward 21, Mira Road, Kochi",High,Escalated
+G0630,Boundary wall broken at government school posing safety risk,Education,"Ward 6, Whitefield, Noida",High,Escalated
+G0631,Street sweeping is irregular; litter piling up near hospital gate,Sanitation,"Ward 37, Model Town, Thane",Medium,Pending
+G0632,Need bicycle stand near station,Transport,"Ward 49, Sector 62, Ghaziabad",Low,Resolved
+G0633,Garbage collection is delayed by 8 days in our area,Sanitation,"Ward 16, Old City, Nagpur",Medium,Resolved
+G0634,Broken speed breaker near railway crossing causing inconvenience,Roads,"Ward 28, Kukatpally, Mysuru",Medium,Pending
+G0635,Large potholes on main road near railway crossing causing accidents,Roads,"Ward 23, Shyamnagar, Gurugram",High,Escalated
+G0636,Foul odour from drains in evenings,Drainage & Sewage,"Ward 10, Civil Lines, Ahmedabad",Medium,Pending
+G0637,Faded zebra crossings and lane markings need repainting,Roads,"Ward 22, Satellite, Ahmedabad",Medium,Resolved
+G0638,Boundary fence collapsed; stray animals entering park,Parks & Recreation,"Ward 14, Attapur, Kanpur",High,Pending
+G0639,Water pipeline burst flooding houses near police chowki,Water Supply,"Ward 25, Kalyanpur, Kanpur",High,Escalated
+G0640,Burning of leaves causing smoke in neighborhood,Pollution,"Ward 4, Patliputra, Mumbai",Medium,Resolved
+G0641,Garbage hasn’t been collected for 6 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 19, Old Town, Amritsar",High,Escalated
+G0642,Chain snatching incidents reported twice this week near hospital gate,Public Safety,"Ward 39, Attapur, Kolkata",High,Resolved
+G0643,Chain snatching incidents reported twice this week near bus depot,Public Safety,"Ward 34, Andheri East, Guwahati",High,Escalated
+G0644,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 23, Vijay Nagar, Bhubaneswar",High,Pending
+G0645,Frequent bus cancellations on Route 18 affecting office commuters,Transport,"Ward 25, Shastri Nagar, Thane",High,Escalated
+G0646,Need mesh covers to prevent plastic entering drains,Drainage & Sewage,"Ward 6, Malleswaram, Kanpur",Low,Escalated
+G0647,Faded zebra crossings and lane markings need repainting,Roads,"Ward 37, DLF Phase 3, Noida",Medium,Pending
+G0648,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 38, Attapur, Indore",Medium,Resolved
+G0649,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 42, Gorakhpur Colony, Lucknow",Medium,Resolved
+G0650,Bus stop lacks shelter and seating,Transport,"Ward 10, Shastri Nagar, Ranchi",Medium,Pending
+G0651,Boundary fence collapsed; stray animals entering park,Parks & Recreation,"Ward 7, Sector 62, Bhopal",High,Escalated
+G0652,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 15, Hadapsar, Delhi",Medium,Resolved
+G0653,Bus stop lacks shelter and seating,Transport,"Ward 39, Rajarhat, Madurai",Medium,Pending
+G0654,Park lights not working; area dark in evenings,Parks & Recreation,"Ward 15, Rajendra Nagar, Dehradun",Medium,Escalated
+G0655,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 12, Panampilly Nagar, Gwalior",Medium,Escalated
+G0656,Bridge approach road damaged; risk to commuters during peak hours,Roads,"Ward 50, Rajendra Nagar, Rajkot",High,Escalated
+G0657,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 34, Sector 15, Gurugram",High,Pending
+G0658,Broken desks and benches need repair,Education,"Ward 36, Malleswaram, Kanpur",Medium,Pending
+G0659,Meter box door broken; needs replacement,Electricity,"Ward 50, Chromepet, Faridabad",Medium,Resolved
+G0660,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 30, Old Town, Gurugram",Medium,Resolved
+G0661,Auto-rickshaw overcharging in our area,Transport,"Ward 21, Panampilly Nagar, Delhi",Medium,Pending
+G0662,Request to conduct air quality monitoring in our ward,Pollution,"Ward 17, Kandivali West, Lucknow",Low,Resolved
+G0663,Generators running without silencers near homes,Pollution,"Ward 6, Perungudi, Amritsar",Medium,Resolved
+G0664,Mid-day meal quality causing food poisoning in students,Education,"Ward 3, MG Road, Guwahati",High,Escalated
+G0665,Large tree branch about to fall near walkway,Parks & Recreation,"Ward 27, Andheri East, Bhubaneswar",High,Escalated
+G0666,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 13, Indira Nagar, Gwalior",High,Escalated
+G0667,Ambulance response delayed by over 25 minutes for critical case,Healthcare,"Ward 39, Madipakkam, Visakhapatnam",High,Escalated
+G0668,Manhole cover missing; open drain dangerous for pedestrians,Drainage & Sewage,"Ward 6, Aliganj, Rajkot",High,Pending
+G0669,Garbage hasn’t been collected for 6 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 10, Model Town, Mysuru",High,Pending
+G0670,Large potholes on main road near market junction causing accidents,Roads,"Ward 4, Sector 15, Dehradun",High,Pending
+G0671,Frequent bus cancellations on Route 63 affecting office commuters,Transport,"Ward 3, Civil Lines, Bhubaneswar",High,Escalated
+G0672,Need mesh covers to prevent plastic entering drains,Drainage & Sewage,"Ward 19, Rajarhat, Jaipur",Low,Resolved
+G0673,Chain snatching incidents reported twice this week near temple road,Public Safety,"Ward 45, Hinjawadi, Gwalior",High,Pending
+G0674,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 28, Aliganj, Ranchi",Medium,Pending
+G0675,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 34, Vijay Nagar, Varanasi",Medium,Resolved
+G0676,Old wooden pole needs upgrade to metal pole,Electricity,"Ward 8, Shastri Nagar, Faridabad",Low,Resolved
+G0677,Major drain blockage causing road flooding,Drainage & Sewage,"Ward 27, Rajendra Nagar, Guwahati",High,Pending
+G0678,Street sweeping is irregular; litter piling up near police chowki,Sanitation,"Ward 45, Chromepet, Patna",Medium,Pending
+G0679,Request to install new speed breaker near school,Roads,"Ward 44, Miyapur, Guwahati",Low,Resolved
+G0680,Need more signage for no-parking zone,Public Safety,"Ward 22, Hadapsar, Ghaziabad",Low,Pending
+G0681,Need shade over assembly area,Education,"Ward 35, Miyapur, Faridabad",Low,Resolved
+G0682,Transformer sparking near community hall; risk of fire,Electricity,"Ward 36, Attapur, Delhi",High,Pending
+G0683,Chain snatching incidents reported twice this week near metro station,Public Safety,"Ward 18, Shastri Nagar, Guwahati",High,Resolved
+G0684,Broken desks and benches need repair,Education,"Ward 49, Andheri East, Ranchi",Medium,Pending
+G0685,Sports equipment request pending,Education,"Ward 24, Panampilly Nagar, Bhubaneswar",Low,Resolved
+G0686,Shortage of teachers for math and science,Education,"Ward 50, Salt Lake, Kolkata",Medium,Pending
+G0687,Broken speed breaker near police chowki causing inconvenience,Roads,"Ward 13, Miyapur, Ghaziabad",Medium,Resolved
+G0688,Contaminated water with foul smell causing stomach issues,Water Supply,"Ward 34, Hadapsar, Jaipur",High,Pending
+G0689,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 3, Hadapsar, Rajkot",Medium,Resolved
+G0690,Boundary wall broken at government school posing safety risk,Education,"Ward 2, Gorakhpur Colony, Bhubaneswar",High,Escalated
+G0691,Contaminated water with foul smell causing stomach issues,Water Supply,"Ward 35, Kandivali West, Gurugram",High,Escalated
+G0692,Garbage collection is delayed by 4 days in our area,Sanitation,"Ward 1, Shyamnagar, Thane",Medium,Pending
+G0693,School bus often late; causes inconvenience,Education,"Ward 18, DLF Phase 3, Thiruvananthapuram",Medium,Escalated
+G0694,Large tree branch about to fall near walkway,Parks & Recreation,"Ward 35, Panampilly Nagar, Hyderabad",High,Pending
+G0695,Frequent bus cancellations on Route 42 affecting office commuters,Transport,"Ward 4, Civil Lines, Noida",High,Pending
+G0696,Leakage from pipeline on side lane wasting water,Water Supply,"Ward 20, Miyapur, Indore",Medium,Escalated
+G0697,Mid-day meal quality causing food poisoning in students,Education,"Ward 6, Satellite, Faridabad",High,Pending
+G0698,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 15, DLF Phase 3, Gwalior",Medium,Pending
+G0699,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 32, Shastri Nagar, Chennai",High,Pending
+G0700,Illegal parking causing blockage near hospital gate,Public Safety,"Ward 50, Baner, Rajkot",Medium,Pending
+G0701,Generators running without silencers near homes,Pollution,"Ward 21, Sahakara Nagar, Chennai",Medium,Pending
+G0702,Transformer sparking near police chowki; risk of fire,Electricity,"Ward 36, MG Road, Ghaziabad",High,Escalated
+G0703,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 35, Satellite, Visakhapatnam",High,Resolved
+G0704,No water supply for 13 days in our area; residents facing severe hardship,Water Supply,"Ward 21, Sahakara Nagar, Pune",High,Pending
+G0705,Water pipeline burst flooding houses near market junction,Water Supply,"Ward 44, Aliganj, Amritsar",High,Resolved
+G0706,Need mesh covers to prevent plastic entering drains,Drainage & Sewage,"Ward 9, Kalyanpur, Mumbai",Low,Pending
+G0707,Garbage hasn’t been collected for 10 days; trash is overflowing and attracting stray animals,Sanitation,"Ward 13, Hinjawadi, Ranchi",High,Resolved
+G0708,Need mesh covers to prevent plastic entering drains,Drainage & Sewage,"Ward 6, Kalyanpur, Mumbai",Low,Resolved
+G0709,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 24, Sahakara Nagar, Hyderabad",High,Escalated
+G0710,Park lights not working; area dark in evenings,Parks & Recreation,"Ward 16, Vyttila, Jamshedpur",Medium,Pending
+G0711,Broken desks and benches need repair,Education,"Ward 35, Hinjawadi, Bhopal",Medium,Pending
+G0712,Street sweeping is irregular; litter piling up near market junction,Sanitation,"Ward 10, Chromepet, Jaipur",Medium,Pending
+G0713,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 43, Vyttila, Jaipur",Medium,Pending
+G0714,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 40, Anna Nagar, Faridabad",Medium,Resolved
+G0715,Contaminated water with foul smell causing stomach issues,Water Supply,"Ward 15, Anna Nagar, Noida",High,Escalated
+G0716,Small drain needs covering near park,Drainage & Sewage,"Ward 18, Kankarbagh, Vadodara",Low,Resolved
+G0717,Install drinking water tap in park,Parks & Recreation,"Ward 8, Kalyanpur, Ghaziabad",Low,Pending
+G0718,Sports equipment request pending,Education,"Ward 34, Shyamnagar, Kolkata",Low,Resolved
+G0719,Broken play equipment injuring children in park,Parks & Recreation,"Ward 40, Model Town, Guwahati",High,Escalated
+G0720,Garbage collection is delayed by 9 days in our area,Sanitation,"Ward 27, Baner, Thiruvananthapuram",Medium,Pending
+G0721,Need bicycle stand near station,Transport,"Ward 4, Vijay Nagar, Ghaziabad",Low,Resolved
+G0722,Shortage of essential medicines for chronic patients,Healthcare,"Ward 19, Madipakkam, Kolkata",High,Resolved
+G0723,Broken play equipment injuring children in park,Parks & Recreation,"Ward 40, Behala, Nagpur",High,Escalated
+G0724,Street sweeping is irregular; litter piling up near community hall,Sanitation,"Ward 43, Panampilly Nagar, Madurai",Medium,Resolved
+G0725,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 34, Rajendra Nagar, Guwahati",Medium,Pending
+G0726,Request for additional dustbin near market junction,Sanitation,"Ward 50, Malleswaram, Visakhapatnam",Low,Pending
+G0727,Mid-day meal quality causing food poisoning in students,Education,"Ward 4, Old Town, Patna",High,Pending
+G0728,Park lights not working; area dark in evenings,Parks & Recreation,"Ward 31, Attapur, Kochi",Medium,Resolved
+G0729,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 1, Chromepet, Gurugram",High,Escalated
+G0730,Water pipeline burst flooding houses near railway crossing,Water Supply,"Ward 28, Shyamnagar, Nagpur",High,Escalated
+G0731,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 30, Hadapsar, Visakhapatnam",High,Pending
+G0732,Install drinking water tap in park,Parks & Recreation,"Ward 21, Sahakara Nagar, Mumbai",Low,Resolved
+G0733,Lab reports delayed beyond expected time,Healthcare,"Ward 34, Sector 15, Gurugram",Medium,Resolved
+G0734,Vaccination camp schedule not communicated properly,Healthcare,"Ward 2, Shyamnagar, Kolkata",Medium,Resolved
+G0735,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 46, Sector 21, Kolkata",Medium,Pending
+G0736,Occasional litter near market area requires attention,Sanitation,"Ward 17, Chromepet, Faridabad",Low,Resolved
+G0737,Loud late-night gatherings causing disturbance,Public Safety,"Ward 17, MG Road, Chennai",Medium,Resolved
+G0738,Need awareness drive on plastic ban compliance,Pollution,"Ward 17, Anna Nagar, Gurugram",Low,Resolved
+G0739,Stormwater drain clogged with silt near playground,Drainage & Sewage,"Ward 7, DLF Phase 3, Vadodara",Medium,Pending
+G0740,Broken desks and benches need repair,Education,"Ward 7, Rajendra Nagar, Chennai",Medium,Pending
+G0741,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 10, Old Town, Mumbai",Medium,Pending
+G0742,Chain snatching incidents reported twice this week near hospital gate,Public Safety,"Ward 33, Newtown, Varanasi",High,Escalated
+G0743,Broken speed breaker near hospital gate causing inconvenience,Roads,"Ward 1, Malleswaram, Ghaziabad",Medium,Pending
+G0744,Burning of leaves causing smoke in neighborhood,Pollution,"Ward 26, Model Town, Kolkata",Medium,Pending
+G0745,Uncontrolled stray dog attacks; children injured in locality,Public Safety,"Ward 42, Salt Lake, Bhopal",High,Escalated
+G0746,Signboards for departments need updating,Healthcare,"Ward 7, Vijay Nagar, Mysuru",Low,Resolved
+G0747,Broken speed breaker near primary school causing inconvenience,Roads,"Ward 13, Shastri Nagar, Jamshedpur",Medium,Pending
+G0748,Public dustbins are full and not cleared regularly in our lane,Sanitation,"Ward 2, Rajendra Nagar, Guwahati",Medium,Pending
+G0749,Request to install new speed breaker near school,Roads,"Ward 14, Old Town, Kanpur",Low,Resolved
+G0750,Street sweeping is irregular; litter piling up near police chowki,Sanitation,"Ward 48, DLF Phase 3, Varanasi",Medium,Pending
+G0751,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 1, Anna Nagar, Hyderabad",High,Pending
+G0752,Need more signage for no-parking zone,Public Safety,"Ward 7, Sector 21, Varanasi",Low,Resolved
+G0753,Generators running without silencers near homes,Pollution,"Ward 48, Hadapsar, Chandigarh",Medium,Pending
+G0754,Sewage water overflowing onto streets causing foul smell and health risk,Sanitation,"Ward 49, Rajendra Nagar, Jamshedpur",High,Pending
+G0755,Large potholes on main road near railway crossing causing accidents,Roads,"Ward 11, Satellite, Madurai",High,Escalated
+G0756,Loud late-night gatherings causing disturbance,Public Safety,"Ward 41, Shyamnagar, Amritsar",Medium,Resolved
+G0757,Lack of police patrolling at night in our neighborhood,Public Safety,"Ward 6, Newtown, Jamshedpur",Medium,Resolved
+G0758,Construction dust not controlled; request water sprinkling,Pollution,"Ward 14, DLF Phase 3, Nagpur",Medium,Pending
+G0759,Meter reading not updated for last cycle,Water Supply,"Ward 39, Anna Nagar, Varanasi",Low,Resolved
+G0760,Meter box door broken; needs replacement,Electricity,"Ward 1, Sahakara Nagar, Visakhapatnam",Medium,Pending
+G0761,Broken play equipment injuring children in park,Parks & Recreation,"Ward 15, Patliputra, Coimbatore",High,Pending
+G0762,Ambulance response delayed by over 85 minutes for critical case,Healthcare,"Ward 32, Anna Nagar, Lucknow",High,Escalated
+G0763,Foot over bridge damaged; unsafe for pedestrians,Transport,"Ward 28, Banjara Hills, Guwahati",High,Resolved
+G0764,Last-mile connectivity issues from metro station,Transport,"Ward 11, Shastri Nagar, Varanasi",Medium,Pending
+G0765,Mid-day meal quality causing food poisoning in students,Education,"Ward 27, Salt Lake, Ranchi",High,Escalated
+G0766,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 13, Malleswaram, Kochi",Medium,Pending
+G0767,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 14, Shyamnagar, Faridabad",Medium,Resolved
+G0768,Request to install new speed breaker near school,Roads,"Ward 41, Baner, Nagpur",Low,Resolved
+G0769,Chain snatching incidents reported twice this week near railway crossing,Public Safety,"Ward 8, Patliputra, Faridabad",High,Escalated
+G0770,Street name boards missing at two junctions,Roads,"Ward 41, Shyamnagar, Lucknow",Low,Resolved
+G0771,Major drain blockage causing road flooding,Drainage & Sewage,"Ward 14, Kalyanpur, Ghaziabad",High,Escalated
+G0772,Need periodic cleaning schedule notice for our ward,Sanitation,"Ward 16, Kandivali West, Noida",Low,Resolved
+G0773,Sewage being released into lake; fish dying,Pollution,"Ward 3, Rajarhat, Prayagraj",High,Pending
+G0774,Shortage of teachers for math and science,Education,"Ward 29, Madipakkam, Visakhapatnam",Medium,Pending
+G0775,Long queues at clinic; insufficient staff during peak hours,Healthcare,"Ward 23, Chromepet, Visakhapatnam",Medium,Pending
+G0776,Mid-day meal quality causing food poisoning in students,Education,"Ward 37, Kalyanpur, Delhi",High,Resolved
+G0777,Ambulance response delayed by over 72 minutes for critical case,Healthcare,"Ward 41, Patliputra, Mumbai",High,Pending
+G0778,Foul odour from drains in evenings,Drainage & Sewage,"Ward 19, Vyttila, Nagpur",Medium,Pending
+G0779,Irrigation sprinklers leaking and wasting water,Parks & Recreation,"Ward 40, Miyapur, Hyderabad",Medium,Pending
+G0780,Loud late-night gatherings causing disturbance,Public Safety,"Ward 40, Rajendra Nagar, Madurai",Medium,Pending
+G0781,Street sweeping is irregular; litter piling up near market junction,Sanitation,"Ward 9, Miyapur, Visakhapatnam",Medium,Pending
+G0782,Water supply limited to 2 hours a day; request extension,Water Supply,"Ward 21, Baner, Nagpur",Medium,Pending
+G0783,Shortage of essential medicines for chronic patients,Healthcare,"Ward 29, Madipakkam, Prayagraj",High,Escalated
+G0784,"Road cave-in reported after heavy rain, immediate repair needed",Roads,"Ward 44, Satellite, Chennai",High,Pending
+G0785,Frequent power cuts 4 times a day; patient on medical equipment affected,Electricity,"Ward 5, Sector 15, Lucknow",High,Pending
+G0786,Need shade over assembly area,Education,"Ward 34, Vijay Nagar, Delhi",Low,Pending
+G0787,Broken desks and benches need repair,Education,"Ward 27, Panampilly Nagar, Delhi",Medium,Pending
+G0788,Broken desks and benches need repair,Education,"Ward 27, Kalyanpur, Guwahati",Medium,Pending
+G0789,Water supply limited to 4 hours a day; request extension,Water Supply,"Ward 37, Sector 62, Bhubaneswar",Medium,Resolved
+G0790,Request for CCTV installation at market junction,Public Safety,"Ward 10, Baner, Thiruvananthapuram",Low,Pending
+G0791,Accident-prone junction without signals near market junction,Transport,"Ward 46, Satellite, Surat",High,Pending
+G0792,Park lights not working; area dark in evenings,Parks & Recreation,"Ward 29, Banjara Hills, Madurai",Medium,Pending
+G0793,Irregular water supply; pressure very low in mornings,Water Supply,"Ward 23, DLF Phase 3, Madurai",Medium,Resolved
+G0794,Street lights not working on main road for 10 days,Electricity,"Ward 26, Madipakkam, Surat",Medium,Resolved
+G0795,Sewage backflow entering homes after rain,Drainage & Sewage,"Ward 31, Chromepet, Nashik",High,Pending
+G0796,Street light timer needs adjustment,Electricity,"Ward 47, Rajarhat, Bengaluru",Low,Resolved
+G0797,Request for additional street light in dark stretch,Electricity,"Ward 29, Baner, Kolkata",Low,Resolved
+G0798,Walking track damaged at multiple points,Parks & Recreation,"Ward 50, Behala, Indore",Medium,Pending
+G0799,Multiple potholes causing slow traffic; needs resurfacing,Roads,"Ward 33, Tollygunge, Indore",Medium,Pending
+G0800,Need shade over assembly area,Education,"Ward 26, DLF Phase 3, Noida",Low,Resolved
+G0801,road lights not working on main Street for 6 days Please resolve quickly,Electricity,"Ward 4, DLF Phase 3, Lucknow",Medium,Resolved
+G0802,Broken play equipment injuring in children park Please resolve quickly,Parks & Recreation,"Ward 2, Civil Lines, Bengaluru",High,Escalated
+G0803,Meter box door replacement needs broken; This needs urgent attention,Electricity,"Ward 36, Kandivali West, Thiruvananthapuram",Medium,Resolved
+G0804,Street lights not working for main road on 9 days This needs urgent attention,Electricity,"Ward 32, Satellite, Varanasi",Medium,Resolved
+G0805,Multiple potholes slow causing traffic; needs resurfacing Pending for days,Roads,"Ward 33, Patliputra, Madurai",Medium,Pending
+G0806,parking Illegal causing blockage near hospital gate Kindly take action,Public Safety,"Ward 37, Tollygunge, Nashik",Medium,Pending
+G0807,Contaminated water with foul smell issues stomach causing This needs urgent attention,Water Supply,"Ward 35, Whitefield, Kolkata",High,Escalated
+G0808,Park lights not working; area in dark evenings Pending for days,Parks & Recreation,"Ward 15, Rajendra Nagar, Dehradun",Medium,Escalated
+G0809,Request for new through route bus our colony This needs urgent attention,Transport,"Ward 15, Kankarbagh, Rajkot",Low,Resolved
+G0810,Request books library for and study materials This needs urgent attention,Education,"Ward 15, Gachibowli, Faridabad",Low,Resolved
+G0811,Lack of patrolling police at night in our neighborhood Pending for days,Public Safety,"Ward 42, Old City, Faridabad",Medium,Resolved
+G0812,Construction dust controlled; not request water sprinkling This needs urgent attention,Pollution,"Ward 49, Kalyanpur, Thane",Medium,Pending
+G0813,Need station stand near bicycle Pending for days,Transport,"Ward 4, Vijay Nagar, Ghaziabad",Low,Resolved
+G0814,Burning of leaves neighborhood smoke in causing Pending for days,Pollution,"Ward 41, Anna Nagar, Bhopal",Medium,Pending
+G0815,Bridge approach to damaged; risk road commuters during peak hours Please resolve quickly,Roads,"Ward 5, Kalyanpur, Visakhapatnam",High,Escalated
+G0816,Sewage being released dying lake; fish into Please resolve quickly,Pollution,"Ward 7, Chromepet, Gwalior",High,Pending
+G0817,Multiple potholes causing slow needs traffic; resurfacing Kindly take action,Roads,"Ward 27, Madipakkam, Ghaziabad",Medium,Pending
+G0818,Faded zebra crossings markings lane and need repainting This needs urgent attention,Roads,"Ward 45, Kalyanpur, Bhopal",Medium,Pending
+G0819,Garbage area is delayed by 13 days in our collection This needs urgent attention,Sanitation,"Ward 32, Newtown, Gurugram",Medium,Pending
+G0820,during queues at clinic; insufficient staff Long peak hours Kindly take action,Healthcare,"Ward 30, Model Town, Lucknow",Medium,Pending
+G0821,Large potholes causing main road near bus depot on accidents Kindly take action,Roads,"Ward 27, Newtown, Gurugram",High,Pending
+G0822,fish being released into lake; Sewage dying This needs urgent attention,Pollution,"Ward 19, MG Road, Bengaluru",High,Escalated
+G0823,commuters approach road damaged; risk to Bridge during peak hours Pending for days,Roads,"Ward 23, Sector 15, Nashik",High,Escalated
+G0824,Illegal gate of industrial waste near hospital dumping affecting residents Kindly take action,Pollution,"Ward 29, Banjara Hills, Mysuru",High,Escalated
+G0825,Old to pole needs upgrade wooden metal pole Kindly take action,Electricity,"Ward 22, Vijay Nagar, Bhopal",Low,Resolved
+G0826,Public dustbins are full lane not cleared regularly in our and Pending for days,Sanitation,"Ward 15, DLF Phase 3, Gwalior",Medium,Pending
+G0827,Bridge approach road damaged; peak to commuters during risk hours Pending for days,Roads,"Ward 33, Newtown, Nagpur",High,Resolved
+G0828,Long at queues clinic; insufficient staff during peak hours Please resolve quickly,Healthcare,"Ward 12, Salt Lake, Patna",Medium,Pending
+G0829,Public dustbins are full cleared not and regularly in our lane Kindly take action,Sanitation,"Ward 12, Aliganj, Ranchi",Medium,Resolved
+G0830,Accident-prone junction without signals near road temple This needs urgent attention,Transport,"Ward 26, Hadapsar, Vadodara",High,Escalated
+G0831,Update timings on board stop display bus This needs urgent attention,Transport,"Ward 9, Mira Road, Faridabad",Low,Resolved
+G0832,in more signage against littering Place market Please resolve quickly,Pollution,"Ward 5, Rajarhat, Patna",Low,Resolved
+G0833,Vaccination camp communicated not schedule properly Kindly take action,Healthcare,"Ward 18, Attapur, Hyderabad",Medium,Pending
+G0834,drain for periodic Request cleaning schedule Pending for days,Drainage & Sewage,"Ward 41, Kandivali West, Surat",Low,Resolved
+G0835,Request for additional market near dustbin junction Please resolve quickly,Sanitation,"Ward 12, Kharadi, Nashik",Low,Escalated
+G0836,Schedule for tanker communicated not supply properly Please resolve quickly,Water Supply,"Ward 29, Indira Nagar, Patna",Low,Resolved
+G0837,Shortage of teachers for and math science This needs urgent attention,Education,"Ward 20, MG Road, Bhopal",Medium,Pending
+G0838,Broken need and benches desks repair Please resolve quickly,Education,"Ward 35, Hinjawadi, Bhopal",Medium,Pending
+G0839,required wire hanging after storm; immediate action Live Kindly take action,Electricity,"Ward 33, Andheri East, Lucknow",High,Resolved
+G0840,Request for new colony route through our bus Please resolve quickly,Transport,"Ward 47, Civil Lines, Madurai",Low,Resolved
+G0841,Foul in from drains odour evenings Kindly take action,Drainage & Sewage,"Ward 10, Civil Lines, Ahmedabad",Medium,Pending
+G0842,Burning of neighborhood causing smoke in leaves This needs urgent attention,Pollution,"Ward 38, Kalyanpur, Surat",Medium,Pending
+G0843,Major flooding blockage causing road drain Please resolve quickly,Drainage & Sewage,"Ward 30, Madipakkam, Bhubaneswar",High,Pending
+G0844,Voltage damaging fluctuations appliances in evening Kindly take action,Electricity,"Ward 2, Anna Nagar, Patna",Medium,Resolved
+G0845,"Road immediate reported after heavy rain, cave-in repair needed Pending for days",Roads,"Ward 35, Perungudi, Mumbai",High,Escalated
+G0846,Schedule tanker for supply not communicated properly Please resolve quickly,Water Supply,"Ward 37, Hadapsar, Bhopal",Low,Resolved
+G0847,Sewage entering backflow homes after rain Pending for days,Drainage & Sewage,"Ward 35, Satellite, Visakhapatnam",High,Resolved
+G0848,needs potholes causing slow traffic; Multiple resurfacing Please resolve quickly,Roads,"Ward 20, Behala, Varanasi",Medium,Resolved
+G0849,office bus cancellations on Route 42 affecting Frequent commuters Pending for days,Transport,"Ward 17, Sector 15, Indore",High,Escalated
+G0850,Water flooding burst pipeline houses near primary school This needs urgent attention,Water Supply,"Ward 16, Sector 62, Nashik",High,Escalated
+G0851,Shortage of and for math teachers science Please resolve quickly,Education,"Ward 32, Aliganj, Vadodara",Medium,Pending
+G0852,Request to breaker new speed install near school This needs urgent attention,Roads,"Ward 7, Whitefield, Vadodara",Low,Resolved
+G0853,Meter for not updated reading last cycle Pending for days,Water Supply,"Ward 43, Perungudi, Kochi",Low,Resolved
+G0854,Leakage from water on side lane wasting pipeline Please resolve quickly,Water Supply,"Ward 30, Tollygunge, Nashik",Medium,Resolved
+G0855,potholes Multiple causing slow traffic; needs resurfacing Please resolve quickly,Roads,"Ward 33, Tollygunge, Indore",Medium,Pending
+G0856,Request for colony bus route through our new Please resolve quickly,Transport,"Ward 15, Kankarbagh, Rajkot",Low,Resolved
+G0857,in play equipment injuring children Broken park This needs urgent attention,Parks & Recreation,"Ward 13, Kankarbagh, Thane",High,Pending
+G0858,Need ban drive on plastic awareness compliance This needs urgent attention,Pollution,"Ward 2, Gachibowli, Bengaluru",Low,Pending
+G0859,Frequent power a 8 times cuts day; patient on medical equipment affected Kindly take action,Electricity,"Ward 19, Civil Lines, Lucknow",High,Pending
+G0860,Bridge approach road risk damaged; to commuters during peak hours This needs urgent attention,Roads,"Ward 23, Sector 15, Nashik",High,Escalated
+G0861,Generators running silencers without near homes Kindly take action,Pollution,"Ward 13, Sector 15, Varanasi",Medium,Pending
+G0862,Broken play equipment injuring children park in This needs urgent attention,Parks & Recreation,"Ward 7, Vyttila, Jaipur",High,Pending
+G0863,No water supply for 13 days in facing area; residents our severe hardship Kindly take action,Water Supply,"Ward 33, Sector 15, Bhubaneswar",High,Escalated
+G0864,Broken and desks benches need repair Pending for days,Education,"Ward 44, Tollygunge, Bhubaneswar",Medium,Pending
+G0865,Reflective road studs road on service required Please resolve quickly,Roads,"Ward 40, DLF Phase 3, Visakhapatnam",Low,Resolved
+G0866,Need mesh covers to drains plastic entering prevent Please resolve quickly,Drainage & Sewage,"Ward 19, Rajarhat, Jaipur",Low,Resolved
+G0867,Loud causing gatherings late-night disturbance Kindly take action,Public Safety,"Ward 28, Old Town, Lucknow",Medium,Pending
+G0868,poisoning meal quality causing food Mid-day in students This needs urgent attention,Education,"Ward 6, Satellite, Faridabad",High,Pending
+G0869,Water pipeline playground flooding houses near burst Kindly take action,Water Supply,"Ward 47, Salt Lake, Ranchi",High,Escalated
+G0870,Garbage hasn’t collected been for 10 days; trash is overflowing and attracting stray animals Pending for days,Sanitation,"Ward 41, Andheri East, Indore",High,Escalated
+G0871,Stormwater with clogged drain silt near railway crossing Pending for days,Drainage & Sewage,"Ward 45, Rajendra Nagar, Guwahati",Medium,Pending
+G0872,junction snatching incidents reported twice this week near market Chain Pending for days,Public Safety,"Ward 37, Rajendra Nagar, Rajkot",High,Pending
+G0873,junctions name boards missing at two Street Kindly take action,Roads,"Ward 29, Baner, Delhi",Low,Pending
+G0874,Request for new route bus through our colony This needs urgent attention,Transport,"Ward 15, Kankarbagh, Rajkot",Low,Resolved
+G0875,equipment power cuts 4 times a day; patient on medical Frequent affected Please resolve quickly,Electricity,"Ward 49, Old Town, Chennai",High,Escalated
+G0876,Auto-rickshaw area in our overcharging Pending for days,Transport,"Ward 24, Kandivali West, Jaipur",Medium,Resolved
+G0877,ward periodic cleaning schedule notice for our Need Kindly take action,Sanitation,"Ward 25, Baner, Vadodara",Low,Pending
+G0878,Request for additional dustbin near junction market Pending for days,Sanitation,"Ward 50, Malleswaram, Visakhapatnam",Low,Pending
+G0879,Burning leaves of causing smoke in neighborhood Please resolve quickly,Pollution,"Ward 7, Civil Lines, Amritsar",Medium,Escalated
+G0880,Faded lane crossings and zebra markings need repainting This needs urgent attention,Roads,"Ward 45, Kalyanpur, Bhopal",Medium,Pending
+G0881,beyond reports delayed Lab expected time Pending for days,Healthcare,"Ward 34, Sector 15, Gurugram",Medium,Resolved
+G0882,Garbage collection is delayed in 3 days by our area Please resolve quickly,Sanitation,"Ward 7, Hadapsar, Jaipur",Medium,Pending
+G0883,Sewage water overflowing onto streets smell foul causing and health risk This needs urgent attention,Sanitation,"Ward 23, Whitefield, Chennai",High,Resolved
+G0884,Vaccination schedule camp not communicated properly Pending for days,Healthcare,"Ward 40, Attapur, Ghaziabad",Medium,Resolved
+G0885,Water pipeline burst flooding near houses temple road Pending for days,Water Supply,"Ward 37, Madipakkam, Guwahati",High,Escalated
+G0886,Foul odour in drains from evenings This needs urgent attention,Drainage & Sewage,"Ward 10, Civil Lines, Ahmedabad",Medium,Pending
+G0887,Public dustbins are full and our cleared regularly in not lane Kindly take action,Sanitation,"Ward 47, Indira Nagar, Hyderabad",Medium,Pending
+G0888,Walking track points at multiple damaged Pending for days,Parks & Recreation,"Ward 43, Attapur, Faridabad",Medium,Resolved
+G0889,Manhole cover missing; open drain pedestrians for dangerous Please resolve quickly,Drainage & Sewage,"Ward 50, Perungudi, Varanasi",High,Escalated
+G0890,Accident-prone junction near signals without community hall This needs urgent attention,Transport,"Ward 41, Panampilly Nagar, Hyderabad",High,Pending
+G0891,unsafe over bridge damaged; Foot for pedestrians Kindly take action,Transport,"Ward 24, Panampilly Nagar, Gurugram",High,Pending
+G0892,twice snatching incidents reported Chain this week near hospital gate Please resolve quickly,Public Safety,"Ward 33, Newtown, Varanasi",High,Escalated
+G0893,Mid-day meal quality poisoning food causing in students Pending for days,Education,"Ward 49, Kalyanpur, Vadodara",High,Pending
+G0894,near junction without signals Accident-prone railway crossing Please resolve quickly,Transport,"Ward 4, Gorakhpur Colony, Thane",High,Escalated
+G0895,hours supply limited to 3 Water a day; request extension Pending for days,Water Supply,"Ward 49, Vijay Nagar, Noida",Medium,Pending
+G0896,Chain snatching incidents gate twice this week near hospital reported Kindly take action,Public Safety,"Ward 39, Attapur, Kolkata",High,Resolved
+G0897,Multiple potholes needs slow traffic; causing resurfacing Pending for days,Roads,"Ward 47, Kharadi, Thiruvananthapuram",Medium,Resolved
+G0898,junctions name boards missing at two Street Kindly take action,Roads,"Ward 40, Malleswaram, Guwahati",Low,Resolved
+G0899,pedestrians cover missing; open drain dangerous for Manhole This needs urgent attention,Drainage & Sewage,"Ward 5, Perungudi, Vadodara",High,Escalated
+G0900,Need our cleaning schedule notice for periodic ward This needs urgent attention,Sanitation,"Ward 27, Sector 21, Mysuru",Low,Resolved
+G0901,"Road cave-in reported after heavy needed immediate repair rain, Pending for days",Roads,"Ward 29, Vijay Nagar, Jaipur",High,Escalated
+G0902,Occasional area near market litter requires attention Pending for days,Sanitation,"Ward 42, Anna Nagar, Faridabad",Low,Pending
+G0903,School causes often late; bus inconvenience Kindly take action,Education,"Ward 6, Tollygunge, Guwahati",Medium,Pending
+G0904,Water pipeline school flooding houses near primary burst Kindly take action,Water Supply,"Ward 5, Rajendra Nagar, Thiruvananthapuram",High,Escalated
+G0905,causes bus often late; School inconvenience Kindly take action,Education,"Ward 6, Tollygunge, Guwahati",Medium,Pending
+G0906,Need drains covers to prevent plastic entering mesh Please resolve quickly,Drainage & Sewage,"Ward 19, Rajarhat, Jaipur",Low,Resolved
+G0907,Sewage backflow entering homes rain after Pending for days,Drainage & Sewage,"Ward 30, Hadapsar, Visakhapatnam",High,Pending
+G0908,Public dustbins are in and not cleared regularly full our lane Pending for days,Sanitation,"Ward 41, Attapur, Delhi",Medium,Resolved
+G0909,causing parking Illegal blockage near hospital gate Pending for days,Public Safety,"Ward 34, Vijay Nagar, Varanasi",Medium,Resolved
+G0910,Broken speed breaker causing community hall near inconvenience Kindly take action,Roads,"Ward 38, Baner, Hyderabad",Medium,Pending
+G0911,Request to install new speed breaker school near This needs urgent attention,Roads,"Ward 29, Sahakara Nagar, Nagpur",Low,Resolved
+G0912,Need periodic cleaning our notice for schedule ward Pending for days,Sanitation,"Ward 25, Baner, Vadodara",Low,Pending
+G0913,Thick causing from factory smoke breathing issues This needs urgent attention,Pollution,"Ward 44, Kharadi, Vadodara",High,Escalated
+G0914,Loud late-night gatherings disturbance causing Please resolve quickly,Public Safety,"Ward 21, Sector 21, Visakhapatnam",Medium,Resolved
+G0915,locality stray dog attacks; children injured in Uncontrolled Kindly take action,Public Safety,"Ward 11, Vijay Nagar, Thiruvananthapuram",High,Escalated
+G0916,Manhole cover missing; open drain pedestrians for dangerous Please resolve quickly,Drainage & Sewage,"Ward 34, Banjara Hills, Amritsar",High,Escalated
+G0917,Street lights not main on working road for 11 days This needs urgent attention,Electricity,"Ward 3, Behala, Kochi",Medium,Resolved
+G0918,Need awareness drive on compliance ban plastic Pending for days,Pollution,"Ward 11, Vijay Nagar, Guwahati",Low,Pending
+G0919,Need covers mesh to prevent plastic entering drains This needs urgent attention,Drainage & Sewage,"Ward 6, Malleswaram, Kanpur",Low,Escalated
+G0920,police junction without signals near Accident-prone chowki Kindly take action,Transport,"Ward 36, Sahakara Nagar, Ghaziabad",High,Escalated
+G0921,Water supply limited a 2 hours to day; request extension This needs urgent attention,Water Supply,"Ward 15, Civil Lines, Noida",Medium,Resolved
+G0922,Street lights not for on main road working 6 days Kindly take action,Electricity,"Ward 4, DLF Phase 3, Lucknow",Medium,Resolved
+G0923,causing late-night gatherings Loud disturbance Please resolve quickly,Public Safety,"Ward 17, MG Road, Chennai",Medium,Resolved
+G0924,lane zebra crossings and Faded markings need repainting This needs urgent attention,Roads,"Ward 29, Madipakkam, Kochi",Medium,Pending
+G0925,near litter Occasional market area requires attention Please resolve quickly,Sanitation,"Ward 6, Chromepet, Kochi",Low,Resolved
+G0926,Uncontrolled dog stray attacks; children injured in locality Kindly take action,Public Safety,"Ward 42, Kandivali West, Mumbai",High,Escalated
+G0927,Garbage collection 4 delayed by is days in our area Please resolve quickly,Sanitation,"Ward 1, Shyamnagar, Thane",Medium,Pending
+G0928,Live wire immediate after storm; hanging action required Kindly take action,Electricity,"Ward 14, Shyamnagar, Thiruvananthapuram",High,Escalated
+G0929,repair desks and benches need Broken This needs urgent attention,Education,"Ward 27, Panampilly Nagar, Delhi",Medium,Pending
+G0930,Long queues peak clinic; insufficient staff during at hours Please resolve quickly,Healthcare,"Ward 30, Model Town, Lucknow",Medium,Pending
+G0931,Frequent power cuts a times 8 day; patient on medical equipment affected Please resolve quickly,Electricity,"Ward 19, Civil Lines, Lucknow",High,Pending
+G0932,Vaccination camp properly not communicated schedule This needs urgent attention,Healthcare,"Ward 40, Attapur, Ghaziabad",Medium,Resolved
+G0933,Sewage being released dying lake; fish into Please resolve quickly,Pollution,"Ward 19, MG Road, Bengaluru",High,Escalated
+G0934,Chain snatching incidents reported twice this market near week junction Pending for days,Public Safety,"Ward 37, Rajendra Nagar, Rajkot",High,Pending
+G0935,Irregular water low pressure very supply; in mornings Please resolve quickly,Water Supply,"Ward 36, Kalyanpur, Jamshedpur",Medium,Resolved
+G0936,onto water overflowing Sewage streets causing foul smell and health risk Please resolve quickly,Sanitation,"Ward 49, Rajendra Nagar, Jamshedpur",High,Pending
+G0937,in collection is delayed by 8 days Garbage our area Please resolve quickly,Sanitation,"Ward 16, Old City, Nagpur",Medium,Resolved
+G0938,Broken speed near breaker playground causing inconvenience This needs urgent attention,Roads,"Ward 10, Satellite, Pune",Medium,Pending
+G0939,Leakage from wasting on side lane pipeline water Please resolve quickly,Water Supply,"Ward 39, Satellite, Indore",Medium,Pending
+G0940,Vaccination camp not schedule communicated properly Please resolve quickly,Healthcare,"Ward 2, Shyamnagar, Kolkata",Medium,Resolved
+G0941,near pipeline burst flooding houses Water primary school Please resolve quickly,Water Supply,"Ward 16, Sector 62, Nashik",High,Escalated
+G0942,market for additional dustbin near Request junction Please resolve quickly,Sanitation,"Ward 12, Kharadi, Nashik",Low,Escalated
+G0943,Boundary fence collapsed; animals stray entering park Pending for days,Parks & Recreation,"Ward 45, DLF Phase 3, Coimbatore",High,Pending
+G0944,Large tree fall about to branch near walkway This needs urgent attention,Parks & Recreation,"Ward 35, Panampilly Nagar, Hyderabad",High,Pending
+G0945,lane dustbins are full and not cleared regularly in our Public This needs urgent attention,Sanitation,"Ward 19, Kankarbagh, Amritsar",Medium,Resolved
+G0946,Irregular water supply; pressure very in low mornings This needs urgent attention,Water Supply,"Ward 46, Sector 21, Kolkata",Medium,Pending
+G0947,Signboards departments for need updating Please resolve quickly,Healthcare,"Ward 7, Vijay Nagar, Mysuru",Low,Resolved
+G0948,no-parking more signage for Need zone This needs urgent attention,Public Safety,"Ward 40, Newtown, Thiruvananthapuram",Low,Pending
+G0949,this snatching incidents reported twice Chain week near market junction This needs urgent attention,Public Safety,"Ward 37, Rajendra Nagar, Rajkot",High,Pending
+G0950,"Road heavy reported after cave-in rain, immediate repair needed Please resolve quickly",Roads,"Ward 40, Vijay Nagar, Delhi",High,Escalated
+G0951,Meter box broken; door needs replacement Kindly take action,Electricity,"Ward 26, Sector 15, Lucknow",Medium,Pending
+G0952,Broken play equipment children injuring in park This needs urgent attention,Parks & Recreation,"Ward 13, Kankarbagh, Thane",High,Pending
+G0953,Sewage backflow entering after homes rain Pending for days,Drainage & Sewage,"Ward 30, Kukatpally, Jamshedpur",High,Escalated
+G0954,Request for and books library study materials Pending for days,Education,"Ward 13, Behala, Lucknow",Low,Resolved
+G0955,Request for additional street stretch in dark light Pending for days,Electricity,"Ward 35, Salt Lake, Hyderabad",Low,Resolved
+G0956,Public dustbins are our and not cleared regularly in full lane Kindly take action,Sanitation,"Ward 3, Gorakhpur Colony, Surat",Medium,Pending
+G0957,track Walking damaged at multiple points Kindly take action,Parks & Recreation,"Ward 27, Aliganj, Jaipur",Medium,Resolved
+G0958,Lack of police patrolling at night our in neighborhood Kindly take action,Public Safety,"Ward 7, Kankarbagh, Bengaluru",Medium,Resolved
+G0959,Long queues at clinic; insufficient staff hours peak during This needs urgent attention,Healthcare,"Ward 30, Model Town, Lucknow",Medium,Pending
+G0960,Voltage evening damaging appliances in fluctuations Please resolve quickly,Electricity,"Ward 21, Rajarhat, Faridabad",Medium,Pending
+G0961,Stormwater drain with clogged silt near primary school This needs urgent attention,Drainage & Sewage,"Ward 16, MG Road, Ranchi",Medium,Resolved
+G0962,Foul from odour drains in evenings Pending for days,Drainage & Sewage,"Ward 27, Aliganj, Visakhapatnam",Medium,Pending
+G0963,Irrigation sprinklers and leaking wasting water Kindly take action,Parks & Recreation,"Ward 3, Andheri East, Varanasi",Medium,Escalated
+G0964,Large potholes on causing road near playground main accidents Kindly take action,Roads,"Ward 36, Patliputra, Mumbai",High,Escalated
+G0965,fall tree branch about to Large near walkway Kindly take action,Parks & Recreation,"Ward 35, Panampilly Nagar, Hyderabad",High,Pending
+G0966,Large tree branch about near fall to walkway This needs urgent attention,Parks & Recreation,"Ward 44, Gorakhpur Colony, Gurugram",High,Escalated
+G0967,Garbage collection is delayed by 10 in days our area Please resolve quickly,Sanitation,"Ward 25, Old Town, Coimbatore",Medium,Pending
+G0968,Stormwater drain clogged with crossing near railway silt Please resolve quickly,Drainage & Sewage,"Ward 45, Rajendra Nagar, Guwahati",Medium,Pending
+G0969,Park not lights working; area dark in evenings Kindly take action,Parks & Recreation,"Ward 15, Rajendra Nagar, Dehradun",Medium,Escalated
+G0970,Foot damaged; bridge over unsafe for pedestrians Please resolve quickly,Transport,"Ward 29, Gorakhpur Colony, Indore",High,Escalated
+G0971,Need covers mesh to prevent plastic entering drains Kindly take action,Drainage & Sewage,"Ward 25, Gachibowli, Patna",Low,Resolved
+G0972,covers mesh Need to prevent plastic entering drains This needs urgent attention,Drainage & Sewage,"Ward 25, Gachibowli, Patna",Low,Resolved
+G0973,Street name boards missing junctions two at Kindly take action,Roads,"Ward 42, Banjara Hills, Bhopal",Low,Resolved
+G0974,cleaning periodic Need schedule notice for our ward Pending for days,Sanitation,"Ward 25, Baner, Vadodara",Low,Pending
+G0975,road junction without signals near temple Accident-prone This needs urgent attention,Transport,"Ward 20, Sahakara Nagar, Amritsar",High,Pending
+G0976,food meal quality causing Mid-day poisoning in students Kindly take action,Education,"Ward 48, Rajarhat, Amritsar",High,Escalated
+G0977,Request for additional street light in stretch dark This needs urgent attention,Electricity,"Ward 14, Kankarbagh, Amritsar",Low,Resolved
+G0978,Long staff at clinic; insufficient queues during peak hours Kindly take action,Healthcare,"Ward 12, Salt Lake, Patna",Medium,Pending
+G0979,Public dustbins are our and not cleared regularly in full lane Kindly take action,Sanitation,"Ward 28, Behala, Thane",Medium,Pending
+G0980,issues smoke from factory causing breathing Thick Kindly take action,Pollution,"Ward 11, Miyapur, Dehradun",High,Escalated
+G0981,Need waiting in benches area for elderly Kindly take action,Healthcare,"Ward 35, Behala, Thane",Low,Resolved
+G0982,Street lights not working on days road for 2 main Please resolve quickly,Electricity,"Ward 8, Indira Nagar, Jaipur",Medium,Pending
+G0983,Large walkway branch about to fall near tree Pending for days,Parks & Recreation,"Ward 27, Andheri East, Bhubaneswar",High,Escalated
+G0984,No water supply area; 13 days in our for residents facing severe hardship Kindly take action,Water Supply,"Ward 33, Sector 15, Bhubaneswar",High,Escalated
+G0985,Public dustbins are lane and not cleared regularly in our full Please resolve quickly,Sanitation,"Ward 15, DLF Phase 3, Gwalior",Medium,Pending
+G0986,Primary closed center health during emergency hours Pending for days,Healthcare,"Ward 8, Civil Lines, Varanasi",High,Escalated
+G0987,Burning smoke leaves causing of in neighborhood Pending for days,Pollution,"Ward 41, Anna Nagar, Bhopal",Medium,Pending
+G0988,Generators running homes silencers near without Please resolve quickly,Pollution,"Ward 50, Hadapsar, Mumbai",Medium,Resolved
+G0989,Meter not reading updated for last cycle This needs urgent attention,Water Supply,"Ward 45, Kankarbagh, Dehradun",Low,Resolved
+G0990,stop Bus lacks shelter and seating Kindly take action,Transport,"Ward 39, Rajarhat, Madurai",Medium,Pending
+G0991,Shortage of chronic medicines for essential patients Kindly take action,Healthcare,"Ward 29, Madipakkam, Prayagraj",High,Escalated
+G0992,Severe ceiling during in classroom leak rains Please resolve quickly,Education,"Ward 50, Kukatpally, Jamshedpur",High,Pending
+G0993,damaging fluctuations Voltage appliances in evening Kindly take action,Electricity,"Ward 21, Rajarhat, Faridabad",Medium,Pending
+G0994,Shortage of chronic medicines for essential patients Pending for days,Healthcare,"Ward 46, Old Town, Bengaluru",High,Pending
+G0995,missing; cover Manhole open drain dangerous for pedestrians Please resolve quickly,Drainage & Sewage,"Ward 5, Perungudi, Vadodara",High,Escalated
+G0996,from Leakage pipeline on side lane wasting water Kindly take action,Water Supply,"Ward 32, Perungudi, Amritsar",Medium,Escalated
+G0997,install to Request new speed breaker near school Pending for days,Roads,"Ward 3, Rajendra Nagar, Jaipur",Low,Resolved
+G0998,our to conduct air quality monitoring in Request ward This needs urgent attention,Pollution,"Ward 43, Chromepet, Bhubaneswar",Low,Escalated
+G0999,Street playground is irregular; litter piling up near sweeping Kindly take action,Sanitation,"Ward 8, Old City, Chandigarh",Medium,Pending
+G1000,Sewage backflow entering homes rain after Kindly take action,Drainage & Sewage,"Ward 35, Satellite, Visakhapatnam",High,Resolved
+G1001,Water supply limited to 3 a hours day; request extension This needs urgent attention,Water Supply,"Ward 4, Tollygunge, Bhubaneswar",Medium,Pending
+G1002,market for CCTV installation at Request junction This needs urgent attention,Public Safety,"Ward 10, Vijay Nagar, Lucknow",Low,Pending
+G1003,Multiple potholes traffic; slow causing needs resurfacing This needs urgent attention,Roads,"Ward 47, Kharadi, Thiruvananthapuram",Medium,Resolved
+G1004,Foot over bridge damaged; unsafe pedestrians for Please resolve quickly,Transport,"Ward 17, Hinjawadi, Kochi",High,Escalated
+G1005,notice periodic cleaning schedule Need for our ward Pending for days,Sanitation,"Ward 25, Baner, Vadodara",Low,Pending
+G1006,for Schedule tanker supply not communicated properly Please resolve quickly,Water Supply,"Ward 37, Hadapsar, Bhopal",Low,Resolved
+G1007,Last-mile from issues connectivity metro station Pending for days,Transport,"Ward 25, Salt Lake, Surat",Medium,Resolved
+G1008,Vaccination communicated schedule not camp properly Pending for days,Healthcare,"Ward 40, Attapur, Ghaziabad",Medium,Resolved
+G1009,breaker speed Broken near market junction causing inconvenience This needs urgent attention,Roads,"Ward 30, Newtown, Surat",Medium,Resolved
+G1010,Need benches in for area waiting elderly This needs urgent attention,Healthcare,"Ward 35, Behala, Thane",Low,Resolved
+G1011,Sewage backflow entering homes rain after Pending for days,Drainage & Sewage,"Ward 35, Satellite, Visakhapatnam",High,Resolved
+G1012,Shortage essential of medicines for chronic patients Pending for days,Healthcare,"Ward 46, Andheri East, Chandigarh",High,Pending
+G1013,Water near burst flooding houses pipeline police chowki Pending for days,Water Supply,"Ward 25, Kalyanpur, Kanpur",High,Escalated
+G1014,wire Live hanging after storm; immediate action required Pending for days,Electricity,"Ward 34, Banjara Hills, Thane",High,Escalated
+G1015,Multiple traffic; causing slow potholes needs resurfacing Kindly take action,Roads,"Ward 48, Hadapsar, Surat",Medium,Pending
+G1016,Major drain blockage causing flooding road Please resolve quickly,Drainage & Sewage,"Ward 30, Madipakkam, Bhubaneswar",High,Pending
+G1017,Open borewell spotted near threat posing life playground Please resolve quickly,Public Safety,"Ward 39, Old City, Visakhapatnam",High,Escalated
+G1018,Water pipeline burst flooding houses near hall community Pending for days,Water Supply,"Ward 41, Vyttila, Ranchi",High,Escalated
+G1019,Sports request equipment pending Kindly take action,Education,"Ward 44, Vyttila, Pune",Low,Resolved
+G1020,"Dead animal not carcass removed near community hall, posing serious hygiene issues This needs urgent attention",Sanitation,"Ward 26, Banjara Hills, Mumbai",High,Escalated
+G1021,Leakage from pipeline on wasting lane side water Please resolve quickly,Water Supply,"Ward 25, Satellite, Ghaziabad",Medium,Resolved
+G1022,Update timings board bus stop display on Please resolve quickly,Transport,"Ward 9, Mira Road, Faridabad",Low,Resolved
+G1023,install to Request new speed breaker near school Pending for days,Roads,"Ward 3, Rajendra Nagar, Jaipur",Low,Resolved
+G1024,Uncontrolled stray dog injured children attacks; in locality This needs urgent attention,Public Safety,"Ward 1, Chromepet, Gurugram",High,Escalated
+G1025,Need awareness drive plastic on ban compliance Please resolve quickly,Pollution,"Ward 2, Gachibowli, Bengaluru",Low,Pending
+G1026,Severe classroom leak in ceiling during rains Please resolve quickly,Education,"Ward 43, Sahakara Nagar, Bhubaneswar",High,Escalated
+G1027,Water burst pipeline flooding houses near primary school Pending for days,Water Supply,"Ward 20, Rajendra Nagar, Ahmedabad",High,Pending
+G1028,Street name boards at missing two junctions This needs urgent attention,Roads,"Ward 40, Malleswaram, Guwahati",Low,Resolved
+G1029,"Road cave-in reported after immediate rain, heavy repair needed Please resolve quickly",Roads,"Ward 30, Civil Lines, Ranchi",High,Escalated
+G1030,Uncontrolled stray dog attacks; locality injured in children Pending for days,Public Safety,"Ward 36, Sahakara Nagar, Dehradun",High,Resolved
+G1031,Vaccination camp communicated not schedule properly Please resolve quickly,Healthcare,"Ward 2, Shyamnagar, Kolkata",Medium,Resolved
+G1032,of Lack police patrolling at night in our neighborhood Pending for days,Public Safety,"Ward 42, Old City, Faridabad",Medium,Resolved
+G1033,Request for junction installation at market CCTV Pending for days,Public Safety,"Ward 10, Vijay Nagar, Lucknow",Low,Pending
+G1034,"Road cave-in reported repair heavy rain, immediate after needed Kindly take action",Roads,"Ward 44, Satellite, Chennai",High,Pending
+G1035,causing potholes Multiple slow traffic; needs resurfacing Kindly take action,Roads,"Ward 48, Hadapsar, Surat",Medium,Pending
+G1036,Live wire hanging after required immediate action storm; This needs urgent attention,Electricity,"Ward 14, Shyamnagar, Thiruvananthapuram",High,Escalated
+G1037,Meter replacement door broken; needs box Kindly take action,Electricity,"Ward 35, Attapur, Ghaziabad",Medium,Resolved
+G1038,Large potholes main on road near market junction causing accidents Kindly take action,Roads,"Ward 4, Sector 15, Dehradun",High,Pending
+G1039,dark for additional street light in Request stretch Kindly take action,Electricity,"Ward 14, Kankarbagh, Amritsar",Low,Resolved
+G1040,box Meter door broken; needs replacement This needs urgent attention,Electricity,"Ward 11, Panampilly Nagar, Faridabad",Medium,Resolved
+G1041,Broken desks and benches repair need Kindly take action,Education,"Ward 49, Andheri East, Ranchi",Medium,Pending
+G1042,Install tap water drinking in park Pending for days,Parks & Recreation,"Ward 25, Gorakhpur Colony, Visakhapatnam",Low,Resolved
+G1043,Shortage patients essential medicines for chronic of This needs urgent attention,Healthcare,"Ward 45, Kharadi, Noida",High,Escalated
+G1044,Broken need and benches desks repair This needs urgent attention,Education,"Ward 27, Panampilly Nagar, Delhi",Medium,Pending
+G1045,Public dustbins are cleared and not full regularly in our lane This needs urgent attention,Sanitation,"Ward 45, Banjara Hills, Faridabad",Medium,Pending
+G1046,are dustbins Public full and not cleared regularly in our lane Pending for days,Sanitation,"Ward 47, Indira Nagar, Hyderabad",Medium,Pending
+G1047,Long peak at clinic; insufficient staff during queues hours Kindly take action,Healthcare,"Ward 21, Sector 21, Mumbai",Medium,Resolved
+G1048,"Dead animal not carcass removed near playground, posing serious hygiene issues Please resolve quickly",Sanitation,"Ward 22, Sahakara Nagar, Gwalior",High,Escalated
+G1049,disturbance late-night gatherings causing Loud Pending for days,Public Safety,"Ward 29, Chromepet, Patna",Medium,Pending
+G1050,"Dead animal carcass not near removed community hall, posing serious hygiene issues Kindly take action",Sanitation,"Ward 26, Banjara Hills, Mumbai",High,Escalated
+G1051,camp for organizing health awareness Request This needs urgent attention,Healthcare,"Ward 32, Kharadi, Patna",Low,Escalated
+G1052,Reflective road studs required on road service Please resolve quickly,Roads,"Ward 33, Andheri East, Dehradun",Low,Resolved
+G1053,Generators running without silencers homes near Pending for days,Pollution,"Ward 13, Sector 15, Varanasi",Medium,Pending
+G1054,Foul in from drains odour evenings Pending for days,Drainage & Sewage,"Ward 42, Kalyanpur, Patna",Medium,Escalated
+G1055,Street timer light needs adjustment Pending for days,Electricity,"Ward 34, Perungudi, Gwalior",Low,Resolved
+G1056,near parking causing blockage Illegal hospital gate Kindly take action,Public Safety,"Ward 39, Satellite, Nagpur",Medium,Pending
+G1057,Foot over bridge unsafe damaged; for pedestrians Pending for days,Transport,"Ward 28, Banjara Hills, Guwahati",High,Resolved
+G1058,Foul evenings from drains in odour Pending for days,Drainage & Sewage,"Ward 31, Andheri East, Kolkata",Medium,Pending
+G1059,Long queues at clinic; insufficient staff hours peak during Please resolve quickly,Healthcare,"Ward 12, Rajarhat, Gwalior",Medium,Pending
+G1060,Sewage water overflowing onto streets causing health smell and foul risk Pending for days,Sanitation,"Ward 23, Mira Road, Chennai",High,Escalated
+G1061,during queues at clinic; insufficient staff Long peak hours Kindly take action,Healthcare,"Ward 45, Kalyanpur, Surat",Medium,Resolved
+G1062,potholes Multiple causing slow traffic; needs resurfacing Please resolve quickly,Roads,"Ward 19, Vijay Nagar, Prayagraj",Medium,Pending
+G1063,Primary closed center health during emergency hours This needs urgent attention,Healthcare,"Ward 43, Andheri East, Coimbatore",High,Escalated
+G1064,Street litter is irregular; sweeping piling up near community hall Kindly take action,Sanitation,"Ward 43, Panampilly Nagar, Madurai",Medium,Resolved
+G1065,Meter replacement door broken; needs box This needs urgent attention,Electricity,"Ward 50, Chromepet, Faridabad",Medium,Resolved
+G1066,Water pipeline burst near houses flooding playground Please resolve quickly,Water Supply,"Ward 47, Salt Lake, Ranchi",High,Escalated
+G1067,Request drain periodic for cleaning schedule This needs urgent attention,Drainage & Sewage,"Ward 41, Kandivali West, Surat",Low,Resolved
+G1068,park play equipment injuring children in Broken Please resolve quickly,Parks & Recreation,"Ward 40, Behala, Nagpur",High,Escalated
+G1069,Meter for not updated reading last cycle This needs urgent attention,Water Supply,"Ward 47, Sahakara Nagar, Jamshedpur",Low,Resolved
+G1070,Frequent commuters cancellations on Route 5C affecting office bus Pending for days,Transport,"Ward 14, Kandivali West, Surat",High,Resolved
+G1071,case response delayed by over 71 minutes for critical Ambulance Pending for days,Healthcare,"Ward 49, Behala, Pune",High,Pending
+G1072,Long queues peak clinic; insufficient staff during at hours Kindly take action,Healthcare,"Ward 23, Chromepet, Visakhapatnam",Medium,Pending
+G1073,Boundary fence collapsed; stray animals park entering Kindly take action,Parks & Recreation,"Ward 13, Satellite, Visakhapatnam",High,Escalated
+G1074,insufficient queues at clinic; Long staff during peak hours Kindly take action,Healthcare,"Ward 14, Shyamnagar, Faridabad",Medium,Resolved
+G1075,Lack of police patrolling neighborhood night in our at Pending for days,Public Safety,"Ward 19, Attapur, Mysuru",Medium,Resolved
+G1076,Public dustbins are full and not cleared regularly our in lane Pending for days,Sanitation,"Ward 43, Vyttila, Jaipur",Medium,Pending
+G1077,commuters approach road damaged; risk to Bridge during peak hours This needs urgent attention,Roads,"Ward 30, Andheri East, Kanpur",High,Pending
+G1078,Chain snatching incidents reported twice this near week railway crossing Pending for days,Public Safety,"Ward 35, Sector 21, Amritsar",High,Escalated
+G1079,backflow Sewage entering homes after rain Please resolve quickly,Drainage & Sewage,"Ward 41, Chromepet, Madurai",High,Pending
+G1080,for Signboards departments need updating This needs urgent attention,Healthcare,"Ward 44, Malleswaram, Kanpur",Low,Pending
+G1081,over shade Need assembly area This needs urgent attention,Education,"Ward 14, Kankarbagh, Prayagraj",Low,Resolved
+G1082,Construction dust not request controlled; water sprinkling This needs urgent attention,Pollution,"Ward 14, DLF Phase 3, Nagpur",Medium,Pending
+G1083,"Road cave-in reported after heavy needed immediate repair rain, Pending for days",Roads,"Ward 13, Indira Nagar, Gwalior",High,Escalated
+G1084,late-night Loud gatherings causing disturbance This needs urgent attention,Public Safety,"Ward 14, Vyttila, Coimbatore",Medium,Pending
+G1085,a power cuts 5 times Frequent day; patient on medical equipment affected Pending for days,Electricity,"Ward 32, Kandivali West, Bhopal",High,Escalated
+G1086,Request to conduct air quality monitoring in ward our Please resolve quickly,Pollution,"Ward 8, Patliputra, Chennai",Low,Pending
+G1087,Open borewell posing near playground spotted life threat This needs urgent attention,Public Safety,"Ward 39, Old City, Visakhapatnam",High,Escalated
+G1088,supply water No for 4 days in our area; residents facing severe hardship Please resolve quickly,Water Supply,"Ward 11, Panampilly Nagar, Faridabad",High,Escalated
+G1089,Park lights not working; area evenings in dark This needs urgent attention,Parks & Recreation,"Ward 31, Sector 21, Patna",Medium,Resolved
+G1090,in stray dog attacks; children injured Uncontrolled locality Please resolve quickly,Public Safety,"Ward 42, Kandivali West, Mumbai",High,Escalated
+G1091,Severe ceiling leak classroom in during rains This needs urgent attention,Education,"Ward 43, Sahakara Nagar, Bhubaneswar",High,Escalated
+G1092,shade Need over assembly area Kindly take action,Education,"Ward 14, Kankarbagh, Prayagraj",Low,Resolved
+G1093,tap drinking water Install in park Kindly take action,Parks & Recreation,"Ward 8, Kalyanpur, Ghaziabad",Low,Pending
+G1094,markings zebra crossings and lane Faded need repainting Please resolve quickly,Roads,"Ward 29, Madipakkam, Kochi",Medium,Pending
+G1095,seating stop lacks shelter and Bus Kindly take action,Transport,"Ward 39, Rajarhat, Madurai",Medium,Pending
+G1096,Foul odour in drains from evenings Please resolve quickly,Drainage & Sewage,"Ward 9, Sector 15, Vadodara",Medium,Pending
+G1097,Sports pending request equipment Please resolve quickly,Education,"Ward 48, Banjara Hills, Thane",Low,Pending
+G1098,Vaccination not schedule camp communicated properly Pending for days,Healthcare,"Ward 11, Malleswaram, Mumbai",Medium,Pending
+G1099,Chain snatching incidents reported twice this week railway near crossing This needs urgent attention,Public Safety,"Ward 35, Sector 21, Amritsar",High,Escalated
+G1100,Request our new bus route through for colony Please resolve quickly,Transport,"Ward 47, Civil Lines, Madurai",Low,Resolved
+G1101,dog stray Uncontrolled attacks; children injured in locality Kindly take action,Public Safety,"Ward 32, Shastri Nagar, Chennai",High,Pending
+G1102,Walking track multiple at damaged points Please resolve quickly,Parks & Recreation,"Ward 24, Kandivali West, Dehradun",Medium,Pending
+G1103,Foot over unsafe damaged; bridge for pedestrians Please resolve quickly,Transport,"Ward 23, Sahakara Nagar, Madurai",High,Escalated
+G1104,Last-mile connectivity issues station metro from Please resolve quickly,Transport,"Ward 32, Sector 62, Kanpur",Medium,Pending
+G1105,Long queues insufficient clinic; at staff during peak hours Pending for days,Healthcare,"Ward 45, Kalyanpur, Surat",Medium,Resolved
+G1106,for Request CCTV installation at market junction Pending for days,Public Safety,"Ward 33, Sahakara Nagar, Coimbatore",Low,Resolved
+G1107,Request to breaker new speed install near school Please resolve quickly,Roads,"Ward 27, Miyapur, Ahmedabad",Low,Resolved
+G1108,School bus late; often causes inconvenience Pending for days,Education,"Ward 40, Kandivali West, Varanasi",Medium,Pending
+G1109,Large tree branch about to fall walkway near Kindly take action,Parks & Recreation,"Ward 27, Andheri East, Bhubaneswar",High,Escalated
+G1110,entering fence collapsed; stray animals Boundary park Pending for days,Parks & Recreation,"Ward 41, Madipakkam, Kolkata",High,Escalated
+G1111,Foul in from drains odour evenings Pending for days,Drainage & Sewage,"Ward 9, Sector 15, Vadodara",Medium,Pending
+G1112,delayed collection is Garbage by 13 days in our area Kindly take action,Sanitation,"Ward 32, Newtown, Gurugram",Medium,Pending
+G1113,equipment Sports request pending Please resolve quickly,Education,"Ward 2, Anna Nagar, Guwahati",Low,Resolved
+G1114,Burning leaves of causing smoke in neighborhood Pending for days,Pollution,"Ward 12, Gachibowli, Jamshedpur",Medium,Pending
+G1115,Garbage collection is delayed 4 by days in our area Kindly take action,Sanitation,"Ward 1, Shyamnagar, Thane",Medium,Pending
+G1116,Request for junction dustbin near market additional Pending for days,Sanitation,"Ward 50, Malleswaram, Visakhapatnam",Low,Pending
+G1117,Garbage hasn’t been collected and 10 days; trash is overflowing for attracting stray animals Kindly take action,Sanitation,"Ward 41, Andheri East, Indore",High,Escalated
+G1118,Request to ward air quality monitoring in our conduct Pending for days,Pollution,"Ward 8, Patliputra, Chennai",Low,Pending
+G1119,lake; being released into Sewage fish dying Please resolve quickly,Pollution,"Ward 8, Sector 15, Kanpur",High,Pending
+G1120,Ambulance by delayed response over 72 minutes for critical case This needs urgent attention,Healthcare,"Ward 41, Patliputra, Mumbai",High,Pending
+G1121,Update timings board bus stop display on Kindly take action,Transport,"Ward 5, Rajarhat, Thane",Low,Resolved
+G1122,Broken causing breaker near hospital gate speed inconvenience Please resolve quickly,Roads,"Ward 1, Malleswaram, Ghaziabad",Medium,Pending
+G1123,Lab delayed reports beyond expected time Please resolve quickly,Healthcare,"Ward 34, Sector 15, Gurugram",Medium,Resolved
+G1124,Sewage homes entering backflow after rain Please resolve quickly,Drainage & Sewage,"Ward 38, Malleswaram, Madurai",High,Escalated
+G1125,Water supply limited extension 3 hours a day; request to Kindly take action,Water Supply,"Ward 25, Andheri East, Thiruvananthapuram",Medium,Pending
+G1126,Need on drive awareness plastic ban compliance Please resolve quickly,Pollution,"Ward 11, Vijay Nagar, Guwahati",Low,Pending
+G1127,commuters bus cancellations on Route 42 affecting office Frequent This needs urgent attention,Transport,"Ward 17, Sector 15, Indore",High,Escalated
+G1128,"Road rain, reported after heavy cave-in immediate repair needed Pending for days",Roads,"Ward 35, Perungudi, Mumbai",High,Escalated
+G1129,Garbage by is delayed collection 8 days in our area This needs urgent attention,Sanitation,"Ward 16, Old City, Nagpur",Medium,Resolved
+G1130,Frequent bus cancellations on Route 18 commuters office affecting This needs urgent attention,Transport,"Ward 25, Shastri Nagar, Thane",High,Escalated
+G1131,Loud late-night causing gatherings disturbance Please resolve quickly,Public Safety,"Ward 14, Vyttila, Coimbatore",Medium,Pending
+G1132,Request for library materials and study books Pending for days,Education,"Ward 34, Kukatpally, Chandigarh",Low,Resolved
+G1133,Water limited supply to 4 hours a day; request extension Pending for days,Water Supply,"Ward 22, Aliganj, Gwalior",Medium,Pending
+G1134,Garbage hasn’t been collected for 6 is trash days; overflowing and attracting stray animals Pending for days,Sanitation,"Ward 41, Hadapsar, Noida",High,Escalated
+G1135,Meter box needs broken; door replacement Pending for days,Electricity,"Ward 36, Kandivali West, Thiruvananthapuram",Medium,Resolved
+G1136,Illegal near of industrial waste dumping police chowki affecting residents This needs urgent attention,Pollution,"Ward 28, Kharadi, Jaipur",High,Pending
+G1137,bus Frequent cancellations on Route 5C affecting office commuters Please resolve quickly,Transport,"Ward 23, Sahakara Nagar, Dehradun",High,Escalated
+G1138,Update timings bus on stop display board Pending for days,Transport,"Ward 47, Kharadi, Kanpur",Low,Resolved
+G1139,Water supply limited to 3 extension a day; request hours Please resolve quickly,Water Supply,"Ward 15, Mira Road, Mumbai",Medium,Resolved
+G1140,needs box door broken; Meter replacement This needs urgent attention,Electricity,"Ward 11, Kandivali West, Kochi",Medium,Resolved
+G1141,water Slow outflow; drain needs desilting This needs urgent attention,Drainage & Sewage,"Ward 23, Panampilly Nagar, Bengaluru",Medium,Pending
+G1142,Large potholes on accidents road near railway crossing causing main Pending for days,Roads,"Ward 23, Shyamnagar, Gurugram",High,Escalated
+G1143,Meter box replacement broken; needs door Please resolve quickly,Electricity,"Ward 50, Chromepet, Faridabad",Medium,Resolved
+G1144,requires litter near market area Occasional attention Pending for days,Sanitation,"Ward 6, Chromepet, Kochi",Low,Resolved
+G1145,Request to breaker new speed install near school Please resolve quickly,Roads,"Ward 22, Malleswaram, Nagpur",Low,Resolved
+G1146,Foot over bridge damaged; for unsafe pedestrians Please resolve quickly,Transport,"Ward 29, Gorakhpur Colony, Indore",High,Escalated
+G1147,Contaminated causing with foul smell water stomach issues Please resolve quickly,Water Supply,"Ward 35, Kandivali West, Gurugram",High,Escalated
+G1148,Bridge approach road damaged; risk to peak during commuters hours This needs urgent attention,Roads,"Ward 35, Rajarhat, Mysuru",High,Pending
+G1149,"Road cave-in reported immediate heavy rain, after repair needed This needs urgent attention",Roads,"Ward 30, Civil Lines, Ranchi",High,Escalated
+G1150,pending equipment request Sports Please resolve quickly,Education,"Ward 32, Aliganj, Gurugram",Low,Resolved
+G1151,School bus causes late; often inconvenience Please resolve quickly,Education,"Ward 25, Indira Nagar, Coimbatore",Medium,Pending
+G1152,smell water with foul Contaminated causing stomach issues Kindly take action,Water Supply,"Ward 16, MG Road, Varanasi",High,Pending
+G1153,Live wire hanging storm; after immediate action required Please resolve quickly,Electricity,"Ward 14, Shyamnagar, Thiruvananthapuram",High,Escalated
+G1154,Contaminated issues with foul smell causing stomach water Please resolve quickly,Water Supply,"Ward 15, Anna Nagar, Noida",High,Escalated
+G1155,Chain snatching incidents reported twice this week road temple near Kindly take action,Public Safety,"Ward 21, Mira Road, Kochi",High,Escalated
+G1156,Need benches in waiting area elderly for Pending for days,Healthcare,"Ward 20, Patliputra, Patna",Low,Resolved
+G1157,during ceiling leak in classroom Severe rains Please resolve quickly,Education,"Ward 34, Vijay Nagar, Ranchi",High,Pending
+G1158,Garbage collection is delayed by 14 in days our area This needs urgent attention,Sanitation,"Ward 36, Mira Road, Ahmedabad",Medium,Resolved
+G1159,Request drain periodic for cleaning schedule Please resolve quickly,Drainage & Sewage,"Ward 13, Rajendra Nagar, Rajkot",Low,Resolved
+G1160,Shortage of teachers and math for science Pending for days,Education,"Ward 20, MG Road, Bhopal",Medium,Pending
+G1161,Multiple potholes causing slow traffic; resurfacing needs This needs urgent attention,Roads,"Ward 48, Hadapsar, Surat",Medium,Pending
+G1162,Street sweeping piling irregular; litter is up near playground This needs urgent attention,Sanitation,"Ward 16, Mira Road, Thiruvananthapuram",Medium,Escalated
+G1163,Foul in from drains odour evenings Kindly take action,Drainage & Sewage,"Ward 42, Kalyanpur, Patna",Medium,Escalated
+G1164,Transformer sparking near primary of risk school; fire Pending for days,Electricity,"Ward 27, Kharadi, Jamshedpur",High,Pending
+G1165,"Road reported cave-in after heavy rain, immediate repair needed Please resolve quickly",Roads,"Ward 22, Old City, Visakhapatnam",High,Escalated
+G1166,Street lights not working days main road for 11 on Kindly take action,Electricity,"Ward 3, Behala, Kochi",Medium,Resolved
+G1167,Request for new bus colony through our route Pending for days,Transport,"Ward 47, Civil Lines, Madurai",Low,Resolved
+G1168,this snatching incidents reported twice Chain week near market junction Kindly take action,Public Safety,"Ward 8, Patliputra, Jaipur",High,Escalated
+G1169,Street sweeping piling irregular; litter is up near playground This needs urgent attention,Sanitation,"Ward 8, Old City, Chandigarh",Medium,Pending
+G1170,Uncontrolled stray injured attacks; children dog in locality Kindly take action,Public Safety,"Ward 34, Sector 62, Bhubaneswar",High,Escalated
+G1171,Illegal dumping of industrial police near waste chowki affecting residents Please resolve quickly,Pollution,"Ward 28, Kharadi, Jaipur",High,Pending
+G1172,piling sweeping is irregular; litter Street up near temple road Please resolve quickly,Sanitation,"Ward 37, Salt Lake, Jamshedpur",Medium,Pending
+G1173,Sewage homes entering backflow after rain Pending for days,Drainage & Sewage,"Ward 35, Satellite, Visakhapatnam",High,Resolved
+G1174,of sparking near community hall; risk Transformer fire Kindly take action,Electricity,"Ward 6, Sector 15, Lucknow",High,Pending
+G1175,Park lights in working; area dark not evenings Please resolve quickly,Parks & Recreation,"Ward 7, Gachibowli, Noida",Medium,Resolved
+G1176,Loud causing gatherings late-night disturbance Please resolve quickly,Public Safety,"Ward 27, Salt Lake, Chennai",Medium,Pending
+G1177,Water supply limited to a hours 4 day; request extension Pending for days,Water Supply,"Ward 22, Aliganj, Gwalior",Medium,Pending
+G1178,Irrigation sprinklers wasting and leaking water This needs urgent attention,Parks & Recreation,"Ward 16, Behala, Guwahati",Medium,Pending
+G1179,Shortage of teachers for science and math This needs urgent attention,Education,"Ward 43, Miyapur, Gwalior",Medium,Resolved
+G1180,Street lights 4 working on main road for not days This needs urgent attention,Electricity,"Ward 5, Perungudi, Nashik",Medium,Resolved
+G1181,Illegal metro of industrial waste near dumping station affecting residents This needs urgent attention,Pollution,"Ward 2, Indira Nagar, Vadodara",High,Escalated
+G1182,Sewage fish released into lake; being dying This needs urgent attention,Pollution,"Ward 9, Patliputra, Bhopal",High,Escalated
+G1183,connectivity Last-mile issues from metro station Please resolve quickly,Transport,"Ward 32, Sector 62, Kanpur",Medium,Pending
+G1184,Leakage from pipeline on side lane water wasting Pending for days,Water Supply,"Ward 44, Sector 21, Dehradun",Medium,Pending
+G1185,at wall broken Boundary government school posing safety risk Kindly take action,Education,"Ward 6, Whitefield, Noida",High,Escalated
+G1186,pole wooden Old needs upgrade to metal pole Pending for days,Electricity,"Ward 12, Kankarbagh, Bhopal",Low,Resolved
+G1187,injured stray dog attacks; children Uncontrolled in locality Please resolve quickly,Public Safety,"Ward 36, Sahakara Nagar, Dehradun",High,Resolved
+G1188,Garbage collection days delayed by 6 is in our area Pending for days,Sanitation,"Ward 50, Sector 62, Patna",Medium,Pending
+G1189,Water supply limited extension 1 hours a day; request to Kindly take action,Water Supply,"Ward 1, Hinjawadi, Ghaziabad",Medium,Pending
+G1190,Accident-prone junction without signals road temple near Kindly take action,Transport,"Ward 39, Sector 62, Patna",High,Escalated
+G1191,tree Large branch about to fall near walkway This needs urgent attention,Parks & Recreation,"Ward 35, Baner, Ranchi",High,Escalated
+G1192,Sewage overflowing water onto streets causing foul smell and health risk Pending for days,Sanitation,"Ward 23, Mira Road, Chennai",High,Escalated
+G1193,Shortage of teachers for science and math Please resolve quickly,Education,"Ward 29, Madipakkam, Visakhapatnam",Medium,Pending
+G1194,Broken speed inconvenience near market junction causing breaker This needs urgent attention,Roads,"Ward 30, Newtown, Surat",Medium,Resolved
+G1195,Bus shelter lacks stop and seating This needs urgent attention,Transport,"Ward 41, Vijay Nagar, Amritsar",Medium,Resolved
+G1196,Transformer sparking near police chowki; of risk fire Please resolve quickly,Electricity,"Ward 41, Sahakara Nagar, Nagpur",High,Escalated
+G1197,causing meal quality Mid-day food poisoning in students Please resolve quickly,Education,"Ward 7, Kalyanpur, Delhi",High,Pending
+G1198,Street sweeping chowki irregular; litter piling up near police is This needs urgent attention,Sanitation,"Ward 34, Panampilly Nagar, Kanpur",Medium,Resolved
+G1199,Illegal near of industrial waste dumping temple road affecting residents Pending for days,Pollution,"Ward 33, Chromepet, Guwahati",High,Escalated
+G1200,Street lights not working road main on for 9 days Pending for days,Electricity,"Ward 32, Satellite, Varanasi",Medium,Resolved
+G1201,Bridge approach during damaged; risk to commuters road peak hours Kindly take action,Roads,"Ward 34, Rajendra Nagar, Chandigarh",High,Pending
+G1202,Request for additional street dark in light stretch This needs urgent attention,Electricity,"Ward 5, Gachibowli, Madurai",Low,Resolved
+G1203,Long queues at clinic; insufficient staff during hours peak Pending for days,Healthcare,"Ward 47, Panampilly Nagar, Bengaluru",Medium,Resolved
+G1204,near parking causing blockage Illegal hospital gate Kindly take action,Public Safety,"Ward 34, Vijay Nagar, Varanasi",Medium,Resolved
+G1205,Water pipeline burst near houses flooding police chowki This needs urgent attention,Water Supply,"Ward 25, Kalyanpur, Kanpur",High,Escalated
+G1206,Broken desks and repair need benches Pending for days,Education,"Ward 35, Hinjawadi, Bhopal",Medium,Pending
+G1207,Illegal causing parking blockage near hospital gate Pending for days,Public Safety,"Ward 37, Tollygunge, Nashik",Medium,Pending
+G1208,Frequent bus cancellations Route on 5C affecting office commuters Kindly take action,Transport,"Ward 14, Kandivali West, Surat",High,Resolved
+G1209,Walking damaged track at multiple points This needs urgent attention,Parks & Recreation,"Ward 15, Old Town, Kochi",Medium,Pending
+G1210,Walking track at damaged multiple points This needs urgent attention,Parks & Recreation,"Ward 24, Kandivali West, Dehradun",Medium,Pending
+G1211,time reports delayed beyond expected Lab Please resolve quickly,Healthcare,"Ward 6, Shastri Nagar, Patna",Medium,Escalated
+G1212,Request for more benches dustbins and Pending for days,Parks & Recreation,"Ward 20, Newtown, Surat",Low,Pending
+G1213,water from pipeline on side lane wasting Leakage This needs urgent attention,Water Supply,"Ward 39, Model Town, Mumbai",Medium,Pending
+G1214,market for CCTV installation at Request junction This needs urgent attention,Public Safety,"Ward 10, Baner, Thiruvananthapuram",Low,Pending
+G1215,Thick smoke factory from causing breathing issues Please resolve quickly,Pollution,"Ward 44, Kharadi, Vadodara",High,Escalated
+G1216,Auto-rickshaw overcharging in area our This needs urgent attention,Transport,"Ward 1, Shyamnagar, Mysuru",Medium,Pending
+G1217,Mid-day meal causing quality food poisoning in students This needs urgent attention,Education,"Ward 49, Kalyanpur, Vadodara",High,Pending
+G1218,Accident-prone junction near signals without temple road Kindly take action,Transport,"Ward 8, Chromepet, Jamshedpur",High,Escalated
+G1219,Garbage collection is by delayed 14 days in our area Kindly take action,Sanitation,"Ward 9, Madipakkam, Mumbai",Medium,Pending
+G1220,late; bus often School causes inconvenience Kindly take action,Education,"Ward 3, Chromepet, Indore",Medium,Pending
+G1221,Garbage our is delayed by 4 days in collection area This needs urgent attention,Sanitation,"Ward 36, MG Road, Varanasi",Medium,Escalated
+G1222,Chain snatching incidents reported twice week this near temple road Pending for days,Public Safety,"Ward 32, Vyttila, Coimbatore",High,Escalated
+G1223,School late; often bus causes inconvenience Kindly take action,Education,"Ward 7, Anna Nagar, Bengaluru",Medium,Pending
+G1224,Chain snatching bus reported twice this week near incidents depot Kindly take action,Public Safety,"Ward 34, Andheri East, Guwahati",High,Escalated
+G1225,after backflow entering homes Sewage rain Kindly take action,Drainage & Sewage,"Ward 41, Chromepet, Madurai",High,Pending
+G1226,Foul odour in drains from evenings Kindly take action,Drainage & Sewage,"Ward 5, Kharadi, Chandigarh",Medium,Pending
+G1227,Transformer sparking near police fire risk of chowki; This needs urgent attention,Electricity,"Ward 41, Sahakara Nagar, Nagpur",High,Escalated
+G1228,road drain blockage causing Major flooding Kindly take action,Drainage & Sewage,"Ward 30, Madipakkam, Bhubaneswar",High,Pending
+G1229,odour Foul from drains in evenings Pending for days,Drainage & Sewage,"Ward 37, Chromepet, Ghaziabad",Medium,Pending
+G1230,supply Water limited to 3 hours a day; request extension This needs urgent attention,Water Supply,"Ward 15, Mira Road, Mumbai",Medium,Resolved
+G1231,Irregular water supply; very pressure low in mornings Kindly take action,Water Supply,"Ward 30, Old City, Ranchi",Medium,Pending
+G1232,with water Contaminated foul smell causing stomach issues This needs urgent attention,Water Supply,"Ward 35, Kandivali West, Gurugram",High,Escalated
+G1233,Public dustbins are lane and not cleared regularly in our full Please resolve quickly,Sanitation,"Ward 2, Rajendra Nagar, Guwahati",Medium,Pending
+G1234,Shortage of essential chronic for medicines patients Kindly take action,Healthcare,"Ward 30, Mira Road, Rajkot",High,Escalated
+G1235,evenings odour from drains in Foul Please resolve quickly,Drainage & Sewage,"Ward 47, Vyttila, Varanasi",Medium,Resolved
+G1236,Leakage from pipeline lane side on wasting water Pending for days,Water Supply,"Ward 38, Attapur, Indore",Medium,Resolved
+G1237,Lab beyond delayed reports expected time Pending for days,Healthcare,"Ward 43, Shastri Nagar, Ghaziabad",Medium,Pending
+G1238,School often bus late; causes inconvenience Pending for days,Education,"Ward 40, Kandivali West, Varanasi",Medium,Pending
+G1239,Lack of patrolling police at night in our neighborhood This needs urgent attention,Public Safety,"Ward 41, DLF Phase 3, Dehradun",Medium,Pending
+G1240,bus timings on Update stop display board Kindly take action,Transport,"Ward 33, Rajarhat, Lucknow",Low,Resolved
+G1241,Large tree branch about walkway fall near to Please resolve quickly,Parks & Recreation,"Ward 35, Panampilly Nagar, Hyderabad",High,Pending
+G1242,not dust Construction controlled; request water sprinkling Please resolve quickly,Pollution,"Ward 14, DLF Phase 3, Nagpur",Medium,Pending
+G1243,Reflective road studs required on road service Pending for days,Roads,"Ward 40, DLF Phase 3, Visakhapatnam",Low,Resolved
+G1244,locality stray dog attacks; children injured in Uncontrolled This needs urgent attention,Public Safety,"Ward 11, Vijay Nagar, Thiruvananthapuram",High,Escalated
+G1245,Request to install new school breaker near speed This needs urgent attention,Roads,"Ward 23, Attapur, Noida",Low,Pending
+G1246,by response delayed Ambulance over 87 minutes for critical case This needs urgent attention,Healthcare,"Ward 47, Old Town, Varanasi",High,Pending
+G1247,Request for new in connection water recently built lane Kindly take action,Water Supply,"Ward 29, Miyapur, Patna",Low,Resolved
+G1248,Faded zebra markings and lane crossings need repainting This needs urgent attention,Roads,"Ward 22, Satellite, Ahmedabad",Medium,Resolved
+G1249,Lab reports beyond delayed expected time Please resolve quickly,Healthcare,"Ward 34, Sector 15, Gurugram",Medium,Resolved
+G1250,near bicycle stand Need station Pending for days,Transport,"Ward 6, Kukatpally, Kochi",Low,Resolved
+G1251,Broken play equipment in children injuring park Please resolve quickly,Parks & Recreation,"Ward 15, Patliputra, Coimbatore",High,Pending
+G1252,Foul from odour drains in evenings This needs urgent attention,Drainage & Sewage,"Ward 9, Sector 15, Vadodara",Medium,Pending
+G1253,Frequent power cuts 8 times a day; affected on medical equipment patient Kindly take action,Electricity,"Ward 19, Civil Lines, Lucknow",High,Pending
+G1254,junction sweeping is irregular; litter piling up near market Street Please resolve quickly,Sanitation,"Ward 9, Miyapur, Visakhapatnam",Medium,Pending
+G1255,during ceiling leak in classroom Severe rains Kindly take action,Education,"Ward 18, Vyttila, Varanasi",High,Escalated
+G1256,Lack of police neighborhood at night in our patrolling Please resolve quickly,Public Safety,"Ward 33, Kankarbagh, Faridabad",Medium,Resolved
+G1257,signals junction without Accident-prone near temple road Pending for days,Transport,"Ward 20, Sahakara Nagar, Amritsar",High,Pending
+G1258,Street sweeping market irregular; litter piling up near is junction Pending for days,Sanitation,"Ward 9, Miyapur, Visakhapatnam",Medium,Pending
+G1259,Need plastic covers to prevent mesh entering drains Please resolve quickly,Drainage & Sewage,"Ward 6, Malleswaram, Kanpur",Low,Escalated
+G1260,needs potholes causing slow traffic; Multiple resurfacing Please resolve quickly,Roads,"Ward 27, Madipakkam, Ghaziabad",Medium,Pending
+G1261,Street needs timer light adjustment Kindly take action,Electricity,"Ward 34, Perungudi, Gwalior",Low,Resolved
+G1262,Long insufficient at clinic; queues staff during peak hours Pending for days,Healthcare,"Ward 21, Sector 21, Mumbai",Medium,Resolved
+G1263,Frequent bus cancellations Route on 63 affecting office commuters Pending for days,Transport,"Ward 3, Civil Lines, Bhubaneswar",High,Escalated
+G1264,Bridge risk road damaged; approach to commuters during peak hours Kindly take action,Roads,"Ward 33, Newtown, Nagpur",High,Resolved
+G1265,Chain week incidents reported twice this snatching near temple road Kindly take action,Public Safety,"Ward 32, Vyttila, Coimbatore",High,Escalated
+G1266,"Road cave-in needed after heavy rain, immediate repair reported This needs urgent attention",Roads,"Ward 34, Sector 15, Gurugram",High,Pending
+G1267,Multiple potholes causing slow needs traffic; resurfacing Please resolve quickly,Roads,"Ward 47, Kharadi, Thiruvananthapuram",Medium,Resolved
+G1268,Broken speed breaker near causing junction market inconvenience Please resolve quickly,Roads,"Ward 30, Newtown, Surat",Medium,Resolved
+G1269,reading Meter not updated for last cycle Please resolve quickly,Water Supply,"Ward 45, Kankarbagh, Dehradun",Low,Resolved
+G1270,Auto-rickshaw overcharging area our in Kindly take action,Transport,"Ward 24, Kandivali West, Jaipur",Medium,Resolved
+G1271,fence Boundary collapsed; stray animals entering park This needs urgent attention,Parks & Recreation,"Ward 14, Attapur, Kanpur",High,Pending
+G1272,Manhole cover missing; open for dangerous drain pedestrians Pending for days,Drainage & Sewage,"Ward 34, Banjara Hills, Amritsar",High,Escalated
+G1273,Foul odour evenings drains in from This needs urgent attention,Drainage & Sewage,"Ward 38, Rajarhat, Prayagraj",Medium,Pending
+G1274,Request for additional stretch light in dark street Kindly take action,Electricity,"Ward 35, Salt Lake, Hyderabad",Low,Resolved
+G1275,Stormwater drain near with silt clogged playground Please resolve quickly,Drainage & Sewage,"Ward 7, DLF Phase 3, Vadodara",Medium,Pending
+G1276,dumping Illegal of industrial waste near hospital gate affecting residents Kindly take action,Pollution,"Ward 29, Banjara Hills, Mysuru",High,Escalated
+G1277,accidents potholes on main road near railway crossing causing Large This needs urgent attention,Roads,"Ward 34, Anna Nagar, Thane",High,Pending
+G1278,Transformer school; near primary sparking risk of fire Please resolve quickly,Electricity,"Ward 27, Kharadi, Jamshedpur",High,Pending
+G1279,Transformer risk near police chowki; sparking of fire This needs urgent attention,Electricity,"Ward 36, MG Road, Ghaziabad",High,Escalated
+G1280,hours supply limited to 3 Water a day; request extension Please resolve quickly,Water Supply,"Ward 44, Andheri East, Kochi",Medium,Pending
+G1281,broken; box door Meter needs replacement This needs urgent attention,Electricity,"Ward 35, Attapur, Ghaziabad",Medium,Resolved
+G1282,Chain snatching incidents reported metro this week near twice station Kindly take action,Public Safety,"Ward 18, Shastri Nagar, Guwahati",High,Resolved
+G1283,Garbage collection is delayed by 14 days in area our Pending for days,Sanitation,"Ward 9, Madipakkam, Mumbai",Medium,Pending
+G1284,Water supply extension to 2 hours a day; request limited This needs urgent attention,Water Supply,"Ward 46, Mira Road, Chandigarh",Medium,Pending
+G1285,Broken equipment play injuring children in park Please resolve quickly,Parks & Recreation,"Ward 46, Shyamnagar, Noida",High,Pending
+G1286,Large potholes main on road near railway crossing causing accidents Kindly take action,Roads,"Ward 34, Anna Nagar, Thane",High,Pending
+G1287,Foul in from drains odour evenings Please resolve quickly,Drainage & Sewage,"Ward 33, Behala, Mumbai",Medium,Escalated
+G1288,Irregular water supply; pressure mornings low in very Please resolve quickly,Water Supply,"Ward 43, Sector 21, Dehradun",Medium,Pending
+G1289,Loud late-night causing gatherings disturbance Please resolve quickly,Public Safety,"Ward 36, Model Town, Mumbai",Medium,Resolved
+G1290,Water supply to limited 1 hours a day; request extension Please resolve quickly,Water Supply,"Ward 28, Kandivali West, Rajkot",Medium,Resolved
+G1291,Park lights dark working; area not in evenings Please resolve quickly,Parks & Recreation,"Ward 16, Vyttila, Jamshedpur",Medium,Pending
+G1292,Loud late-night causing gatherings disturbance Please resolve quickly,Public Safety,"Ward 17, MG Road, Chennai",Medium,Resolved
+G1293,Illegal dumping near industrial waste of police chowki affecting residents This needs urgent attention,Pollution,"Ward 28, Kharadi, Jaipur",High,Pending
+G1294,Sewage smell overflowing onto streets causing foul water and health risk Please resolve quickly,Sanitation,"Ward 12, Perungudi, Chennai",High,Escalated
+G1295,Public dustbins are lane and not cleared regularly in our full Please resolve quickly,Sanitation,"Ward 27, Salt Lake, Pune",Medium,Escalated
+G1296,Thick breathing from factory causing smoke issues Pending for days,Pollution,"Ward 44, Kharadi, Vadodara",High,Escalated
+G1297,Construction dust controlled; not request water sprinkling Pending for days,Pollution,"Ward 8, Kankarbagh, Surat",Medium,Escalated
+G1298,Request for library books materials study and Kindly take action,Education,"Ward 15, Gachibowli, Faridabad",Low,Resolved
+G1299,Need shade over area assembly This needs urgent attention,Education,"Ward 14, Kankarbagh, Prayagraj",Low,Resolved
+G1300,Broken speed causing near playground breaker inconvenience Kindly take action,Roads,"Ward 10, Satellite, Pune",Medium,Pending
+G1301,Live wire hanging action storm; immediate after required Pending for days,Electricity,"Ward 39, Panampilly Nagar, Bhopal",High,Escalated
+G1302,broken; box door Meter needs replacement Pending for days,Electricity,"Ward 50, Chromepet, Faridabad",Medium,Resolved
+G1303,"Road repair reported after heavy rain, immediate cave-in needed Pending for days",Roads,"Ward 36, Rajarhat, Hyderabad",High,Escalated
+G1304,Leakage from pipeline on wasting lane side water Please resolve quickly,Water Supply,"Ward 25, Satellite, Ghaziabad",Medium,Resolved
+G1305,Irregular water supply; in very low pressure mornings Please resolve quickly,Water Supply,"Ward 3, Hadapsar, Rajkot",Medium,Resolved
+G1306,Large near on main road potholes bus depot causing accidents Pending for days,Roads,"Ward 27, Newtown, Gurugram",High,Pending
+G1307,Irrigation leaking sprinklers and wasting water Pending for days,Parks & Recreation,"Ward 32, Sector 15, Noida",Medium,Resolved
+G1308,Irregular water very pressure supply; low in mornings Kindly take action,Water Supply,"Ward 40, Perungudi, Patna",Medium,Resolved
+G1309,Sewage being into released lake; fish dying Kindly take action,Pollution,"Ward 15, Hinjawadi, Nashik",High,Escalated
+G1310,delayed collection is Garbage by 6 days in our area Pending for days,Sanitation,"Ward 50, Sector 62, Patna",Medium,Pending
+G1311,pole wooden Old needs upgrade to metal pole Please resolve quickly,Electricity,"Ward 12, Kankarbagh, Bhopal",Low,Resolved
+G1312,Broken desks and need benches repair Pending for days,Education,"Ward 7, Rajendra Nagar, Chennai",Medium,Pending
+G1313,Manhole cover open missing; drain dangerous for pedestrians Please resolve quickly,Drainage & Sewage,"Ward 10, Rajendra Nagar, Gwalior",High,Pending
+G1314,Meter needs door broken; box replacement Kindly take action,Electricity,"Ward 22, Madipakkam, Mysuru",Medium,Pending
+G1315,Water pipeline burst flooding school near primary houses This needs urgent attention,Water Supply,"Ward 16, Sector 62, Nashik",High,Escalated
+G1316,communicated camp schedule not Vaccination properly Pending for days,Healthcare,"Ward 2, Shyamnagar, Kolkata",Medium,Resolved
+G1317,Foot over bridge for unsafe damaged; pedestrians This needs urgent attention,Transport,"Ward 24, Panampilly Nagar, Gurugram",High,Pending
+G1318,Illegal parking hospital blockage near causing gate This needs urgent attention,Public Safety,"Ward 39, Satellite, Nagpur",Medium,Pending
+G1319,Public dustbins are full in not cleared regularly and our lane Kindly take action,Sanitation,"Ward 2, Rajendra Nagar, Guwahati",Medium,Pending
+G1320,not lights Street working on main road for 2 days Pending for days,Electricity,"Ward 8, Indira Nagar, Jaipur",Medium,Pending
+G1321,Ambulance response delayed by minutes 49 over for critical case Please resolve quickly,Healthcare,"Ward 19, Hinjawadi, Hyderabad",High,Escalated
+G1322,parking Illegal causing blockage near hospital gate Please resolve quickly,Public Safety,"Ward 24, Mira Road, Varanasi",Medium,Resolved
+G1323,Multiple resurfacing causing slow traffic; needs potholes Pending for days,Roads,"Ward 20, Behala, Varanasi",Medium,Resolved
+G1324,Garbage in is delayed by 6 days collection our area Pending for days,Sanitation,"Ward 50, Sector 62, Patna",Medium,Pending
+G1325,Park in not working; area dark lights evenings Kindly take action,Parks & Recreation,"Ward 7, Gachibowli, Noida",Medium,Resolved
+G1326,Irrigation water leaking and wasting sprinklers Kindly take action,Parks & Recreation,"Ward 26, Shastri Nagar, Ranchi",Medium,Escalated
+G1327,Last-mile metro issues from connectivity station Please resolve quickly,Transport,"Ward 4, DLF Phase 3, Nagpur",Medium,Resolved
+G1328,Public not are full and dustbins cleared regularly in our lane This needs urgent attention,Sanitation,"Ward 40, Aliganj, Jaipur",Medium,Escalated
+G1329,resurfacing potholes causing slow traffic; needs Multiple This needs urgent attention,Roads,"Ward 48, Hadapsar, Surat",Medium,Pending
+G1330,Meter box door needs broken; replacement Please resolve quickly,Electricity,"Ward 1, Sahakara Nagar, Visakhapatnam",Medium,Pending
+G1331,Sewage fish released into lake; being dying Please resolve quickly,Pollution,"Ward 49, Kharadi, Amritsar",High,Escalated
+G1332,Street lights not working main on road for 9 days Kindly take action,Electricity,"Ward 37, MG Road, Varanasi",Medium,Pending
+G1333,Large potholes on road main near railway crossing causing accidents Pending for days,Roads,"Ward 34, Anna Nagar, Thane",High,Pending
+G1334,disturbance late-night gatherings causing Loud This needs urgent attention,Public Safety,"Ward 27, Salt Lake, Chennai",Medium,Pending
+G1335,at name boards missing Street two junctions This needs urgent attention,Roads,"Ward 40, Malleswaram, Guwahati",Low,Resolved
+G1336,Water supply limited request 3 hours a day; to extension Pending for days,Water Supply,"Ward 44, Andheri East, Kochi",Medium,Pending
+G1337,Frequent bus cancellations 63 Route on affecting office commuters Pending for days,Transport,"Ward 43, Hadapsar, Amritsar",High,Pending
+G1338,Public dustbins full are and not cleared regularly in our lane This needs urgent attention,Sanitation,"Ward 3, Gorakhpur Colony, Surat",Medium,Pending
+G1339,littering more signage against Place in market This needs urgent attention,Pollution,"Ward 9, Patliputra, Prayagraj",Low,Resolved
+G1340,water Sewage overflowing onto streets causing foul smell and health risk Please resolve quickly,Sanitation,"Ward 23, Whitefield, Chennai",High,Resolved
+G1341,chowki for additional dustbin near police Request Kindly take action,Sanitation,"Ward 4, Gachibowli, Bengaluru",Low,Pending
+G1342,community speed breaker near Broken hall causing inconvenience This needs urgent attention,Roads,"Ward 38, Baner, Hyderabad",Medium,Pending
+G1343,sprinklers Irrigation leaking and wasting water Pending for days,Parks & Recreation,"Ward 32, Sector 15, Noida",Medium,Resolved
+G1344,Chain snatching incidents reported this twice week near hospital gate Please resolve quickly,Public Safety,"Ward 33, Newtown, Varanasi",High,Escalated
+G1345,Meter box broken; door needs replacement Kindly take action,Electricity,"Ward 2, Shyamnagar, Madurai",Medium,Resolved
+G1346,Bridge approach road damaged; risk during commuters to peak hours Please resolve quickly,Roads,"Ward 37, Hadapsar, Vadodara",High,Escalated
+G1347,leaves of Burning causing smoke in neighborhood Pending for days,Pollution,"Ward 26, Model Town, Kolkata",Medium,Pending
+G1348,Need schedule cleaning periodic notice for our ward This needs urgent attention,Sanitation,"Ward 16, Kandivali West, Noida",Low,Resolved
+G1349,Lab time delayed beyond expected reports This needs urgent attention,Healthcare,"Ward 49, Gorakhpur Colony, Jaipur",Medium,Resolved
+G1350,Request for periodic cleaning drain schedule Pending for days,Drainage & Sewage,"Ward 33, Rajarhat, Varanasi",Low,Resolved
+G1351,Old wooden pole metal upgrade to needs pole This needs urgent attention,Electricity,"Ward 8, Shastri Nagar, Faridabad",Low,Resolved
+G1352,Long queues at clinic; insufficient staff peak during hours Kindly take action,Healthcare,"Ward 40, DLF Phase 3, Kolkata",Medium,Resolved
+G1353,Garbage hasn’t been collected for animals days; trash is overflowing and attracting stray 6 This needs urgent attention,Sanitation,"Ward 19, Old Town, Amritsar",High,Escalated
+G1354,box Meter door broken; needs replacement Pending for days,Electricity,"Ward 35, Attapur, Ghaziabad",Medium,Resolved
+G1355,Public dustbins are our and not cleared regularly in full lane Kindly take action,Sanitation,"Ward 40, Salt Lake, Indore",Medium,Pending
+G1356,Manhole cover missing; open dangerous drain for pedestrians Kindly take action,Drainage & Sewage,"Ward 24, Kharadi, Vadodara",High,Escalated
+G1357,Foot over bridge pedestrians unsafe for damaged; This needs urgent attention,Transport,"Ward 29, Gorakhpur Colony, Indore",High,Escalated
+G1358,neighborhood of leaves causing smoke in Burning Please resolve quickly,Pollution,"Ward 26, Kalyanpur, Indore",Medium,Pending
+G1359,Irregular water low pressure very supply; in mornings Pending for days,Water Supply,"Ward 12, Panampilly Nagar, Gwalior",Medium,Escalated
+G1360,Mid-day meal quality in food poisoning causing students Please resolve quickly,Education,"Ward 27, Salt Lake, Ranchi",High,Escalated
+G1361,Auto-rickshaw overcharging in area our Pending for days,Transport,"Ward 21, Panampilly Nagar, Delhi",Medium,Pending
+G1362,Need more for signage no-parking zone Kindly take action,Public Safety,"Ward 22, Hadapsar, Ghaziabad",Low,Pending
+G1363,Request to install breaker speed new near school Pending for days,Roads,"Ward 31, Panampilly Nagar, Madurai",Low,Pending
+G1364,Lack of police patrolling neighborhood night in our at Pending for days,Public Safety,"Ward 46, Aliganj, Hyderabad",Medium,Pending
+G1365,dog stray Uncontrolled attacks; children injured in locality Kindly take action,Public Safety,"Ward 42, Salt Lake, Bhopal",High,Escalated
+G1366,Reflective required studs road on service road This needs urgent attention,Roads,"Ward 16, Banjara Hills, Chandigarh",Low,Resolved
+G1367,Irregular water very pressure supply; low in mornings This needs urgent attention,Water Supply,"Ward 40, Anna Nagar, Faridabad",Medium,Resolved
+G1368,pressure water supply; Irregular very low in mornings Kindly take action,Water Supply,"Ward 13, Malleswaram, Kochi",Medium,Pending
+G1369,Bus seating lacks shelter and stop Please resolve quickly,Transport,"Ward 41, Vijay Nagar, Amritsar",Medium,Resolved
+G1370,about tree branch Large to fall near walkway Pending for days,Parks & Recreation,"Ward 35, Panampilly Nagar, Hyderabad",High,Pending
+G1371,Leakage from pipeline on side water wasting lane This needs urgent attention,Water Supply,"Ward 20, Miyapur, Indore",Medium,Escalated
+G1372,unsafe over bridge damaged; Foot for pedestrians Kindly take action,Transport,"Ward 24, Sahakara Nagar, Hyderabad",High,Escalated
+G1373,Meter reading not updated last for cycle Kindly take action,Water Supply,"Ward 45, Kankarbagh, Dehradun",Low,Resolved
+G1374,Sewage backflow entering homes rain after Pending for days,Drainage & Sewage,"Ward 30, Hadapsar, Visakhapatnam",High,Pending
+G1375,connectivity Last-mile issues from metro station This needs urgent attention,Transport,"Ward 25, Salt Lake, Surat",Medium,Resolved
+G1376,Uncontrolled stray dog attacks; in injured children locality Kindly take action,Public Safety,"Ward 42, Kandivali West, Mumbai",High,Escalated
+G1377,Water pipeline burst market houses near flooding junction Kindly take action,Water Supply,"Ward 44, Aliganj, Amritsar",High,Resolved
+G1378,Meter reading last updated for not cycle This needs urgent attention,Water Supply,"Ward 7, Chromepet, Bhubaneswar",Low,Pending
+G1379,Need bicycle station near stand Please resolve quickly,Transport,"Ward 34, Gachibowli, Hyderabad",Low,Resolved
+G1380,Stormwater with clogged drain silt near playground Kindly take action,Drainage & Sewage,"Ward 7, DLF Phase 3, Vadodara",Medium,Pending
+G1381,Frequent bus cancellations Route on 18 affecting office commuters This needs urgent attention,Transport,"Ward 21, Anna Nagar, Faridabad",High,Escalated
+G1382,Chain snatching incidents temple twice this week near reported road Pending for days,Public Safety,"Ward 45, Hinjawadi, Gwalior",High,Pending
+G1383,Street sweeping is irregular; litter piling junction near market up This needs urgent attention,Sanitation,"Ward 9, Miyapur, Visakhapatnam",Medium,Pending
+G1384,Primary health center emergency during closed hours Kindly take action,Healthcare,"Ward 37, Behala, Bhopal",High,Escalated
+G1385,route for new bus Request through our colony This needs urgent attention,Transport,"Ward 47, Civil Lines, Madurai",Low,Resolved
+G1386,Voltage in damaging appliances fluctuations evening Please resolve quickly,Electricity,"Ward 11, Behala, Kolkata",Medium,Pending
+G1387,Need near stand bicycle station Pending for days,Transport,"Ward 49, Sector 62, Ghaziabad",Low,Resolved
+G1388,and desks Broken benches need repair Pending for days,Education,"Ward 28, Sector 62, Patna",Medium,Resolved
+G1389,Garbage collection is delayed in 14 days by our area Pending for days,Sanitation,"Ward 9, Madipakkam, Mumbai",Medium,Pending
+G1390,Request for CCTV at installation market junction This needs urgent attention,Public Safety,"Ward 33, Sahakara Nagar, Coimbatore",Low,Resolved
+G1391,Severe leak ceiling in classroom during rains Kindly take action,Education,"Ward 50, Kukatpally, Jamshedpur",High,Pending
+G1392,not camp schedule Vaccination communicated properly This needs urgent attention,Healthcare,"Ward 18, Attapur, Hyderabad",Medium,Pending
+G1393,Schedule for tanker supply properly communicated not This needs urgent attention,Water Supply,"Ward 14, Attapur, Bengaluru",Low,Pending
+G1394,Large potholes on main road near playground accidents causing Please resolve quickly,Roads,"Ward 36, Patliputra, Mumbai",High,Escalated
+G1395,Garbage collection is delayed by area days in our 12 Pending for days,Sanitation,"Ward 14, Kankarbagh, Varanasi",Medium,Pending
+G1396,Garbage collection is delayed by 3 our in days area Kindly take action,Sanitation,"Ward 7, Hadapsar, Jaipur",Medium,Pending
+G1397,Large potholes on near road main market junction causing accidents This needs urgent attention,Roads,"Ward 18, Satellite, Gwalior",High,Escalated
+G1398,Meter box broken; door needs replacement This needs urgent attention,Electricity,"Ward 11, Kandivali West, Kochi",Medium,Resolved
+G1399,"needed cave-in reported after heavy rain, immediate repair Road Pending for days",Roads,"Ward 13, Indira Nagar, Gwalior",High,Escalated
+G1400,Request for additional street light stretch dark in Pending for days,Electricity,"Ward 38, Tollygunge, Madurai",Low,Resolved

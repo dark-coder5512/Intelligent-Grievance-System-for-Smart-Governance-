@@ -1,0 +1,10 @@
+Flask>=2.2
+pandas>=1.5
+# The models in `model/` were created with scikit-learn 1.7.1. To avoid
+# InconsistentVersionWarning or potential incompatibilities when unpickling,
+# install the matching version exactly:
+scikit-learn==1.7.1
+joblib>=1.2
+nltk>=3.8
+python-dotenv>=1.0
+mysql-connector-python>=9.0
